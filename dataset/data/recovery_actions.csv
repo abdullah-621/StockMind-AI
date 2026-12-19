@@ -1,0 +1,12 @@
+action_id,recommendation_id,material_id,strategy,executed_qty,realized_net_value,execution_date,warehouse_id,source
+ACT-00001,REC-00011,MAT-0026,Recycling,2423.2,1042.73,2025-11-25,WH-03,synthetic
+ACT-00002,REC-00016,MAT-0039,Internal Reuse,1662.3,6232.6,2025-12-29,WH-03,synthetic
+ACT-00003,REC-00020,MAT-0045,Resale / Liquidation,684.6,1107.39,2025-11-17,WH-03,synthetic
+ACT-00004,REC-00021,MAT-0046,Recycling,363.3,295.52,2025-12-04,WH-03,synthetic
+ACT-00005,REC-00032,MAT-0063,Resale / Liquidation,8041.6,14637.35,2025-12-17,WH-04,synthetic
+ACT-00006,REC-00034,MAT-0069,Recycling,4024.2,2129.59,2025-12-28,WH-02,synthetic
+ACT-00007,REC-00038,MAT-0077,Internal Reuse,11029.6,20133.32,2025-12-09,WH-04,synthetic
+ACT-00008,REC-00040,MAT-0084,Internal Reuse,3723.7,10961.38,2025-11-14,WH-02,synthetic
+ACT-00009,REC-00041,MAT-0091,Resale / Liquidation,1551.0,2370.95,2025-12-02,WH-01,synthetic
+ACT-00010,REC-00058,MAT-0131,Inter-Warehouse Transfer,13866.4,3202.96,2025-12-04,WH-04,synthetic
+ACT-00011,REC-00063,MAT-0148,Internal Reuse,592.0,1828.62,2025-11-01,WH-03,synthetic

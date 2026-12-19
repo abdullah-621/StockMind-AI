@@ -1,0 +1,573 @@
+production_order_id,style,buyer,warehouse_id,order_date,due_date,target_qty_pcs,status,source
+PROD-00001,Chino Pant,Buyer-C (UK),WH-02,2024-01-27,2024-03-13,8000,Completed,synthetic
+PROD-00002,Henley,Buyer-C (UK),WH-02,2024-01-13,2024-02-25,5000,Completed,synthetic
+PROD-00003,Polo Shirt,Buyer-C (UK),WH-02,2024-01-08,2024-02-28,18000,Completed,synthetic
+PROD-00004,Hoodie,Buyer-A (EU),WH-02,2024-01-20,2024-03-01,8000,Completed,synthetic
+PROD-00005,Denim Jacket,Buyer-D (JP),WH-01,2024-01-10,2024-03-01,8000,Completed,synthetic
+PROD-00006,Polo Shirt,Buyer-D (JP),WH-02,2024-01-16,2024-02-22,5000,Completed,synthetic
+PROD-00007,Kids Set,Buyer-E (AU),WH-04,2024-01-05,2024-03-17,3000,Completed,synthetic
+PROD-00008,Tank Top,Buyer-C (UK),WH-03,2024-01-27,2024-04-02,5000,Completed,synthetic
+PROD-00009,Basic Tee,Buyer-B (US),WH-02,2024-01-27,2024-03-04,3000,Completed,synthetic
+PROD-00010,Jogger,Buyer-E (AU),WH-02,2024-01-09,2024-02-14,18000,Completed,synthetic
+PROD-00011,Chino Pant,Buyer-B (US),WH-03,2024-01-07,2024-02-14,3000,Completed,synthetic
+PROD-00012,Denim Jacket,Buyer-A (EU),WH-03,2024-01-15,2024-03-30,2000,Completed,synthetic
+PROD-00013,Active Tee,Buyer-B (US),WH-01,2024-01-16,2024-03-11,5000,Completed,synthetic
+PROD-00014,Chino Pant,Buyer-B (US),WH-02,2024-02-25,2024-04-22,5000,Completed,synthetic
+PROD-00015,Polo Shirt,Buyer-B (US),WH-03,2024-02-15,2024-03-23,2000,Completed,synthetic
+PROD-00016,Jogger,Buyer-C (UK),WH-04,2024-02-06,2024-04-20,12000,Completed,synthetic
+PROD-00017,Active Tee,Buyer-D (JP),WH-03,2024-02-22,2024-04-06,18000,Completed,synthetic
+PROD-00018,Jogger,Buyer-A (EU),WH-01,2024-02-04,2024-04-14,8000,Completed,synthetic
+PROD-00019,Polo Shirt,Buyer-A (EU),WH-03,2024-02-23,2024-04-12,8000,Completed,synthetic
+PROD-00020,Basic Tee,Buyer-E (AU),WH-01,2024-02-17,2024-04-19,18000,Completed,synthetic
+PROD-00021,Kids Set,Buyer-C (UK),WH-02,2024-02-07,2024-04-04,3000,Completed,synthetic
+PROD-00022,Basic Tee,Buyer-D (JP),WH-01,2024-02-17,2024-04-01,2000,Completed,synthetic
+PROD-00023,Legging,Buyer-E (AU),WH-04,2024-02-26,2024-04-04,18000,Completed,synthetic
+PROD-00024,Kids Set,Buyer-C (UK),WH-01,2024-02-25,2024-05-01,18000,Completed,synthetic
+PROD-00025,Sweatshirt,Buyer-C (UK),WH-01,2024-02-10,2024-04-17,18000,Completed,synthetic
+PROD-00026,Active Tee,Buyer-E (AU),WH-01,2024-02-18,2024-03-28,2000,Completed,synthetic
+PROD-00027,Henley,Buyer-C (UK),WH-02,2024-02-10,2024-03-16,18000,Completed,synthetic
+PROD-00028,Hoodie,Buyer-E (AU),WH-03,2024-02-23,2024-05-04,12000,Completed,synthetic
+PROD-00029,Tank Top,Buyer-E (AU),WH-02,2024-02-02,2024-04-11,12000,Completed,synthetic
+PROD-00030,Basic Tee,Buyer-C (UK),WH-04,2024-02-15,2024-03-27,2000,Completed,synthetic
+PROD-00031,Kids Set,Buyer-E (AU),WH-02,2024-02-02,2024-03-18,3000,Completed,synthetic
+PROD-00032,Jogger,Buyer-B (US),WH-01,2024-02-08,2024-03-20,8000,Completed,synthetic
+PROD-00033,Legging,Buyer-A (EU),WH-04,2024-02-17,2024-04-25,8000,Completed,synthetic
+PROD-00034,Jogger,Buyer-C (UK),WH-02,2024-02-23,2024-04-04,5000,Completed,synthetic
+PROD-00035,Chino Pant,Buyer-D (JP),WH-02,2024-02-04,2024-03-31,3000,Completed,synthetic
+PROD-00036,Legging,Buyer-D (JP),WH-01,2024-02-09,2024-04-09,8000,Completed,synthetic
+PROD-00037,Active Tee,Buyer-D (JP),WH-03,2024-02-25,2024-05-07,8000,Completed,synthetic
+PROD-00038,Sweatshirt,Buyer-C (UK),WH-02,2024-02-08,2024-03-27,18000,Completed,synthetic
+PROD-00039,Tank Top,Buyer-A (EU),WH-01,2024-03-06,2024-05-20,3000,Completed,synthetic
+PROD-00040,Legging,Buyer-A (EU),WH-04,2024-03-23,2024-05-06,2000,Completed,synthetic
+PROD-00041,Sweatshirt,Buyer-C (UK),WH-04,2024-03-21,2024-04-28,5000,Completed,synthetic
+PROD-00042,Basic Tee,Buyer-D (JP),WH-04,2024-03-24,2024-05-20,3000,Completed,synthetic
+PROD-00043,Legging,Buyer-E (AU),WH-02,2024-03-01,2024-04-20,12000,Completed,synthetic
+PROD-00044,Henley,Buyer-D (JP),WH-01,2024-03-12,2024-05-09,12000,Completed,synthetic
+PROD-00045,Jogger,Buyer-C (UK),WH-03,2024-03-14,2024-05-26,18000,Completed,synthetic
+PROD-00046,Henley,Buyer-C (UK),WH-02,2024-03-24,2024-05-28,2000,Completed,synthetic
+PROD-00047,Jogger,Buyer-A (EU),WH-01,2024-03-21,2024-05-14,18000,Completed,synthetic
+PROD-00048,Legging,Buyer-E (AU),WH-03,2024-03-07,2024-04-12,5000,Completed,synthetic
+PROD-00049,Sweatshirt,Buyer-B (US),WH-02,2024-03-24,2024-06-01,12000,Completed,synthetic
+PROD-00050,Hoodie,Buyer-A (EU),WH-04,2024-03-13,2024-05-09,18000,Completed,synthetic
+PROD-00051,Denim Jacket,Buyer-E (AU),WH-03,2024-03-20,2024-05-02,5000,Completed,synthetic
+PROD-00052,Kids Set,Buyer-B (US),WH-03,2024-03-20,2024-06-01,12000,Completed,synthetic
+PROD-00053,Denim Jacket,Buyer-C (UK),WH-04,2024-03-28,2024-05-31,12000,Completed,synthetic
+PROD-00054,Denim Jacket,Buyer-A (EU),WH-02,2024-03-15,2024-05-21,18000,Completed,synthetic
+PROD-00055,Jogger,Buyer-A (EU),WH-02,2024-03-13,2024-04-27,12000,Completed,synthetic
+PROD-00056,Legging,Buyer-A (EU),WH-02,2024-03-02,2024-04-15,18000,Completed,synthetic
+PROD-00057,Active Tee,Buyer-D (JP),WH-04,2024-03-17,2024-05-22,18000,Completed,synthetic
+PROD-00058,Tank Top,Buyer-E (AU),WH-01,2024-03-27,2024-05-21,12000,Completed,synthetic
+PROD-00059,Sweatshirt,Buyer-C (UK),WH-04,2024-03-17,2024-05-21,3000,Completed,synthetic
+PROD-00060,Polo Shirt,Buyer-C (UK),WH-01,2024-03-22,2024-05-25,12000,Completed,synthetic
+PROD-00061,Sweatshirt,Buyer-E (AU),WH-03,2024-03-10,2024-04-19,5000,Completed,synthetic
+PROD-00062,Basic Tee,Buyer-A (EU),WH-03,2024-03-15,2024-05-19,8000,Completed,synthetic
+PROD-00063,Polo Shirt,Buyer-D (JP),WH-04,2024-03-11,2024-04-26,12000,Completed,synthetic
+PROD-00064,Jogger,Buyer-B (US),WH-01,2024-03-20,2024-05-12,12000,Completed,synthetic
+PROD-00065,Polo Shirt,Buyer-A (EU),WH-02,2024-03-05,2024-04-18,2000,Completed,synthetic
+PROD-00066,Polo Shirt,Buyer-E (AU),WH-03,2024-03-15,2024-05-28,12000,Cancelled,synthetic
+PROD-00067,Hoodie,Buyer-D (JP),WH-02,2024-03-19,2024-05-16,18000,Completed,synthetic
+PROD-00068,Hoodie,Buyer-E (AU),WH-04,2024-03-16,2024-05-17,5000,Completed,synthetic
+PROD-00069,Henley,Buyer-D (JP),WH-04,2024-04-09,2024-05-29,2000,Completed,synthetic
+PROD-00070,Hoodie,Buyer-D (JP),WH-04,2024-04-22,2024-07-02,5000,Completed,synthetic
+PROD-00071,Tank Top,Buyer-E (AU),WH-02,2024-04-11,2024-06-12,5000,Completed,synthetic
+PROD-00072,Hoodie,Buyer-D (JP),WH-04,2024-04-22,2024-06-18,12000,Completed,synthetic
+PROD-00073,Legging,Buyer-E (AU),WH-02,2024-04-04,2024-05-17,2000,Cancelled,synthetic
+PROD-00074,Kids Set,Buyer-B (US),WH-03,2024-04-16,2024-06-26,5000,Completed,synthetic
+PROD-00075,Henley,Buyer-D (JP),WH-03,2024-04-13,2024-06-10,3000,Completed,synthetic
+PROD-00076,Denim Jacket,Buyer-A (EU),WH-04,2024-04-10,2024-06-03,12000,Cancelled,synthetic
+PROD-00077,Active Tee,Buyer-B (US),WH-01,2024-04-17,2024-05-28,3000,Completed,synthetic
+PROD-00078,Hoodie,Buyer-A (EU),WH-04,2024-04-03,2024-06-07,2000,Completed,synthetic
+PROD-00079,Denim Jacket,Buyer-D (JP),WH-01,2024-04-03,2024-05-10,2000,Completed,synthetic
+PROD-00080,Henley,Buyer-B (US),WH-01,2024-04-17,2024-06-09,3000,Completed,synthetic
+PROD-00081,Jogger,Buyer-C (UK),WH-03,2024-04-16,2024-06-19,2000,Completed,synthetic
+PROD-00082,Sweatshirt,Buyer-C (UK),WH-02,2024-04-03,2024-05-20,5000,Completed,synthetic
+PROD-00083,Denim Jacket,Buyer-D (JP),WH-01,2024-04-22,2024-06-08,12000,Completed,synthetic
+PROD-00084,Jogger,Buyer-C (UK),WH-02,2024-04-17,2024-06-22,2000,Completed,synthetic
+PROD-00085,Chino Pant,Buyer-C (UK),WH-02,2024-04-11,2024-05-26,8000,Completed,synthetic
+PROD-00086,Jogger,Buyer-E (AU),WH-03,2024-04-17,2024-06-11,5000,Completed,synthetic
+PROD-00087,Tank Top,Buyer-C (UK),WH-02,2024-04-28,2024-06-12,8000,Completed,synthetic
+PROD-00088,Chino Pant,Buyer-A (EU),WH-01,2024-04-19,2024-06-26,18000,Completed,synthetic
+PROD-00089,Sweatshirt,Buyer-C (UK),WH-01,2024-04-23,2024-07-02,18000,Completed,synthetic
+PROD-00090,Denim Jacket,Buyer-D (JP),WH-01,2024-04-27,2024-06-22,8000,Completed,synthetic
+PROD-00091,Denim Jacket,Buyer-D (JP),WH-04,2024-04-26,2024-06-08,5000,Completed,synthetic
+PROD-00092,Basic Tee,Buyer-E (AU),WH-02,2024-04-19,2024-06-20,2000,Completed,synthetic
+PROD-00093,Henley,Buyer-D (JP),WH-04,2024-04-22,2024-06-23,3000,Completed,synthetic
+PROD-00094,Hoodie,Buyer-A (EU),WH-04,2024-04-02,2024-05-21,3000,Completed,synthetic
+PROD-00095,Legging,Buyer-B (US),WH-03,2024-04-19,2024-05-25,2000,Completed,synthetic
+PROD-00096,Jogger,Buyer-A (EU),WH-03,2024-04-06,2024-05-12,3000,Completed,synthetic
+PROD-00097,Denim Jacket,Buyer-B (US),WH-01,2024-04-17,2024-05-31,5000,Completed,synthetic
+PROD-00098,Kids Set,Buyer-A (EU),WH-03,2024-04-12,2024-06-18,5000,Completed,synthetic
+PROD-00099,Active Tee,Buyer-D (JP),WH-01,2024-04-01,2024-06-04,3000,Completed,synthetic
+PROD-00100,Hoodie,Buyer-D (JP),WH-03,2024-04-25,2024-06-26,8000,Completed,synthetic
+PROD-00101,Jogger,Buyer-E (AU),WH-01,2024-04-17,2024-06-11,2000,Completed,synthetic
+PROD-00102,Jogger,Buyer-D (JP),WH-03,2024-04-24,2024-06-21,18000,Cancelled,synthetic
+PROD-00103,Active Tee,Buyer-C (UK),WH-04,2024-05-09,2024-07-04,3000,Completed,synthetic
+PROD-00104,Denim Jacket,Buyer-A (EU),WH-04,2024-05-12,2024-06-30,3000,Completed,synthetic
+PROD-00105,Hoodie,Buyer-C (UK),WH-02,2024-05-24,2024-08-03,2000,Completed,synthetic
+PROD-00106,Henley,Buyer-D (JP),WH-01,2024-05-24,2024-07-02,3000,Completed,synthetic
+PROD-00107,Basic Tee,Buyer-C (UK),WH-02,2024-05-02,2024-07-15,8000,Completed,synthetic
+PROD-00108,Tank Top,Buyer-E (AU),WH-02,2024-05-05,2024-06-30,8000,Completed,synthetic
+PROD-00109,Denim Jacket,Buyer-E (AU),WH-02,2024-05-23,2024-07-10,3000,Cancelled,synthetic
+PROD-00110,Tank Top,Buyer-B (US),WH-03,2024-05-06,2024-07-01,3000,Cancelled,synthetic
+PROD-00111,Legging,Buyer-B (US),WH-03,2024-05-26,2024-07-03,3000,Completed,synthetic
+PROD-00112,Active Tee,Buyer-E (AU),WH-03,2024-05-19,2024-06-25,8000,Completed,synthetic
+PROD-00113,Chino Pant,Buyer-E (AU),WH-03,2024-05-27,2024-07-06,12000,Cancelled,synthetic
+PROD-00114,Jogger,Buyer-D (JP),WH-03,2024-05-08,2024-07-16,8000,Cancelled,synthetic
+PROD-00115,Tank Top,Buyer-D (JP),WH-02,2024-05-28,2024-08-01,3000,Completed,synthetic
+PROD-00116,Henley,Buyer-E (AU),WH-04,2024-05-22,2024-07-02,3000,Completed,synthetic
+PROD-00117,Henley,Buyer-D (JP),WH-01,2024-05-03,2024-07-01,18000,Completed,synthetic
+PROD-00118,Kids Set,Buyer-A (EU),WH-03,2024-05-15,2024-06-22,2000,Completed,synthetic
+PROD-00119,Active Tee,Buyer-E (AU),WH-01,2024-05-22,2024-07-19,5000,Completed,synthetic
+PROD-00120,Denim Jacket,Buyer-A (EU),WH-03,2024-05-28,2024-07-23,18000,Completed,synthetic
+PROD-00121,Legging,Buyer-A (EU),WH-03,2024-05-05,2024-07-12,5000,Completed,synthetic
+PROD-00122,Polo Shirt,Buyer-D (JP),WH-02,2024-05-08,2024-07-11,12000,Completed,synthetic
+PROD-00123,Henley,Buyer-C (UK),WH-04,2024-05-14,2024-07-12,8000,Completed,synthetic
+PROD-00124,Active Tee,Buyer-D (JP),WH-01,2024-05-25,2024-07-24,2000,Completed,synthetic
+PROD-00125,Denim Jacket,Buyer-A (EU),WH-03,2024-05-01,2024-06-11,3000,Completed,synthetic
+PROD-00126,Basic Tee,Buyer-A (EU),WH-04,2024-05-22,2024-07-13,2000,Completed,synthetic
+PROD-00127,Basic Tee,Buyer-E (AU),WH-04,2024-05-24,2024-07-05,3000,Completed,synthetic
+PROD-00128,Tank Top,Buyer-E (AU),WH-01,2024-05-24,2024-07-10,8000,Completed,synthetic
+PROD-00129,Henley,Buyer-D (JP),WH-02,2024-05-18,2024-06-27,18000,Completed,synthetic
+PROD-00130,Tank Top,Buyer-C (UK),WH-03,2024-06-10,2024-07-28,8000,Completed,synthetic
+PROD-00131,Basic Tee,Buyer-A (EU),WH-02,2024-06-13,2024-08-14,5000,Completed,synthetic
+PROD-00132,Henley,Buyer-D (JP),WH-04,2024-06-17,2024-07-30,18000,Completed,synthetic
+PROD-00133,Henley,Buyer-B (US),WH-04,2024-06-17,2024-08-05,5000,Completed,synthetic
+PROD-00134,Henley,Buyer-E (AU),WH-03,2024-06-24,2024-08-31,5000,Completed,synthetic
+PROD-00135,Polo Shirt,Buyer-D (JP),WH-04,2024-06-21,2024-07-30,18000,Completed,synthetic
+PROD-00136,Tank Top,Buyer-C (UK),WH-03,2024-06-10,2024-08-19,3000,Completed,synthetic
+PROD-00137,Legging,Buyer-B (US),WH-01,2024-06-21,2024-08-12,2000,Completed,synthetic
+PROD-00138,Henley,Buyer-D (JP),WH-04,2024-06-08,2024-08-05,18000,Completed,synthetic
+PROD-00139,Denim Jacket,Buyer-E (AU),WH-01,2024-06-07,2024-08-09,3000,Completed,synthetic
+PROD-00140,Chino Pant,Buyer-C (UK),WH-02,2024-06-06,2024-08-18,8000,Completed,synthetic
+PROD-00141,Jogger,Buyer-C (UK),WH-01,2024-06-04,2024-07-18,12000,Completed,synthetic
+PROD-00142,Hoodie,Buyer-C (UK),WH-01,2024-06-12,2024-08-15,5000,Completed,synthetic
+PROD-00143,Denim Jacket,Buyer-B (US),WH-04,2024-06-05,2024-08-12,3000,Completed,synthetic
+PROD-00144,Basic Tee,Buyer-B (US),WH-02,2024-06-13,2024-08-12,12000,Completed,synthetic
+PROD-00145,Kids Set,Buyer-A (EU),WH-03,2024-06-03,2024-08-13,12000,Completed,synthetic
+PROD-00146,Legging,Buyer-E (AU),WH-02,2024-06-11,2024-08-12,5000,Completed,synthetic
+PROD-00147,Legging,Buyer-C (UK),WH-01,2024-06-09,2024-07-19,12000,Completed,synthetic
+PROD-00148,Basic Tee,Buyer-B (US),WH-01,2024-06-20,2024-08-29,18000,Completed,synthetic
+PROD-00149,Jogger,Buyer-D (JP),WH-04,2024-06-02,2024-07-20,5000,Completed,synthetic
+PROD-00150,Polo Shirt,Buyer-D (JP),WH-03,2024-06-06,2024-08-01,2000,Completed,synthetic
+PROD-00151,Denim Jacket,Buyer-C (UK),WH-02,2024-06-15,2024-07-27,3000,Completed,synthetic
+PROD-00152,Jogger,Buyer-D (JP),WH-04,2024-06-21,2024-08-17,8000,Completed,synthetic
+PROD-00153,Basic Tee,Buyer-C (UK),WH-04,2024-06-17,2024-08-17,12000,Completed,synthetic
+PROD-00154,Sweatshirt,Buyer-E (AU),WH-02,2024-06-19,2024-08-18,8000,Completed,synthetic
+PROD-00155,Tank Top,Buyer-E (AU),WH-04,2024-06-27,2024-08-11,18000,Cancelled,synthetic
+PROD-00156,Denim Jacket,Buyer-A (EU),WH-02,2024-06-13,2024-08-13,2000,Completed,synthetic
+PROD-00157,Henley,Buyer-C (UK),WH-01,2024-06-06,2024-07-18,12000,Completed,synthetic
+PROD-00158,Jogger,Buyer-B (US),WH-01,2024-06-20,2024-08-30,8000,Completed,synthetic
+PROD-00159,Polo Shirt,Buyer-B (US),WH-02,2024-06-12,2024-08-09,3000,Completed,synthetic
+PROD-00160,Legging,Buyer-E (AU),WH-04,2024-06-06,2024-08-04,12000,Completed,synthetic
+PROD-00161,Basic Tee,Buyer-B (US),WH-03,2024-06-20,2024-07-28,2000,Cancelled,synthetic
+PROD-00162,Legging,Buyer-E (AU),WH-03,2024-06-03,2024-08-01,5000,Completed,synthetic
+PROD-00163,Polo Shirt,Buyer-B (US),WH-02,2024-06-28,2024-08-16,12000,Completed,synthetic
+PROD-00164,Denim Jacket,Buyer-E (AU),WH-02,2024-06-09,2024-08-11,2000,Completed,synthetic
+PROD-00165,Legging,Buyer-C (UK),WH-02,2024-06-06,2024-08-18,3000,Completed,synthetic
+PROD-00166,Kids Set,Buyer-C (UK),WH-01,2024-06-02,2024-07-21,2000,Completed,synthetic
+PROD-00167,Basic Tee,Buyer-B (US),WH-02,2024-06-12,2024-08-22,8000,Completed,synthetic
+PROD-00168,Henley,Buyer-E (AU),WH-01,2024-07-08,2024-09-17,8000,Cancelled,synthetic
+PROD-00169,Chino Pant,Buyer-B (US),WH-02,2024-07-10,2024-08-21,18000,Completed,synthetic
+PROD-00170,Basic Tee,Buyer-E (AU),WH-01,2024-07-22,2024-09-17,5000,Completed,synthetic
+PROD-00171,Sweatshirt,Buyer-B (US),WH-04,2024-07-15,2024-08-19,18000,Completed,synthetic
+PROD-00172,Tank Top,Buyer-D (JP),WH-03,2024-07-25,2024-09-06,5000,Completed,synthetic
+PROD-00173,Basic Tee,Buyer-C (UK),WH-04,2024-07-10,2024-09-21,3000,Completed,synthetic
+PROD-00174,Kids Set,Buyer-E (AU),WH-02,2024-07-19,2024-09-18,12000,Completed,synthetic
+PROD-00175,Denim Jacket,Buyer-D (JP),WH-04,2024-07-20,2024-09-07,3000,Cancelled,synthetic
+PROD-00176,Henley,Buyer-D (JP),WH-04,2024-07-09,2024-08-19,12000,Completed,synthetic
+PROD-00177,Denim Jacket,Buyer-C (UK),WH-01,2024-07-08,2024-08-15,5000,Completed,synthetic
+PROD-00178,Denim Jacket,Buyer-C (UK),WH-01,2024-07-15,2024-08-24,8000,Completed,synthetic
+PROD-00179,Tank Top,Buyer-B (US),WH-02,2024-07-24,2024-09-09,8000,Completed,synthetic
+PROD-00180,Active Tee,Buyer-B (US),WH-04,2024-07-20,2024-08-25,8000,Completed,synthetic
+PROD-00181,Jogger,Buyer-A (EU),WH-01,2024-07-24,2024-09-18,2000,Cancelled,synthetic
+PROD-00182,Hoodie,Buyer-C (UK),WH-04,2024-07-21,2024-08-30,8000,Completed,synthetic
+PROD-00183,Active Tee,Buyer-C (UK),WH-04,2024-07-19,2024-09-13,2000,Completed,synthetic
+PROD-00184,Sweatshirt,Buyer-C (UK),WH-04,2024-07-11,2024-09-13,18000,Completed,synthetic
+PROD-00185,Sweatshirt,Buyer-E (AU),WH-03,2024-07-17,2024-09-13,18000,Completed,synthetic
+PROD-00186,Basic Tee,Buyer-B (US),WH-02,2024-07-12,2024-09-02,18000,Completed,synthetic
+PROD-00187,Legging,Buyer-A (EU),WH-04,2024-07-28,2024-09-04,2000,Completed,synthetic
+PROD-00188,Active Tee,Buyer-C (UK),WH-01,2024-07-18,2024-09-02,8000,Cancelled,synthetic
+PROD-00189,Kids Set,Buyer-A (EU),WH-03,2024-07-21,2024-09-24,2000,Completed,synthetic
+PROD-00190,Legging,Buyer-B (US),WH-01,2024-07-11,2024-09-21,18000,Completed,synthetic
+PROD-00191,Sweatshirt,Buyer-C (UK),WH-02,2024-07-26,2024-09-28,2000,Completed,synthetic
+PROD-00192,Kids Set,Buyer-C (UK),WH-01,2024-07-16,2024-09-11,5000,Completed,synthetic
+PROD-00193,Legging,Buyer-C (UK),WH-02,2024-07-15,2024-09-24,12000,Completed,synthetic
+PROD-00194,Tank Top,Buyer-E (AU),WH-01,2024-07-14,2024-09-12,8000,Completed,synthetic
+PROD-00195,Sweatshirt,Buyer-D (JP),WH-01,2024-07-06,2024-08-15,3000,Completed,synthetic
+PROD-00196,Henley,Buyer-D (JP),WH-03,2024-07-10,2024-09-21,18000,Completed,synthetic
+PROD-00197,Tank Top,Buyer-E (AU),WH-02,2024-08-08,2024-09-19,3000,Completed,synthetic
+PROD-00198,Legging,Buyer-A (EU),WH-01,2024-08-18,2024-10-04,2000,Completed,synthetic
+PROD-00199,Tank Top,Buyer-E (AU),WH-03,2024-08-21,2024-10-10,5000,Completed,synthetic
+PROD-00200,Legging,Buyer-E (AU),WH-03,2024-08-17,2024-10-21,5000,Completed,synthetic
+PROD-00201,Basic Tee,Buyer-C (UK),WH-03,2024-08-10,2024-10-11,5000,Completed,synthetic
+PROD-00202,Hoodie,Buyer-A (EU),WH-03,2024-08-04,2024-09-28,8000,Completed,synthetic
+PROD-00203,Legging,Buyer-B (US),WH-02,2024-08-15,2024-10-05,5000,Completed,synthetic
+PROD-00204,Kids Set,Buyer-B (US),WH-01,2024-08-19,2024-09-27,8000,Completed,synthetic
+PROD-00205,Hoodie,Buyer-B (US),WH-03,2024-08-23,2024-10-06,12000,Completed,synthetic
+PROD-00206,Polo Shirt,Buyer-B (US),WH-04,2024-08-19,2024-10-25,2000,Completed,synthetic
+PROD-00207,Jogger,Buyer-C (UK),WH-03,2024-08-10,2024-09-28,2000,Cancelled,synthetic
+PROD-00208,Jogger,Buyer-B (US),WH-03,2024-08-12,2024-10-12,12000,Cancelled,synthetic
+PROD-00209,Basic Tee,Buyer-B (US),WH-03,2024-08-01,2024-10-01,8000,Completed,synthetic
+PROD-00210,Henley,Buyer-D (JP),WH-01,2024-08-24,2024-10-16,2000,Completed,synthetic
+PROD-00211,Tank Top,Buyer-E (AU),WH-02,2024-08-15,2024-10-17,12000,Completed,synthetic
+PROD-00212,Sweatshirt,Buyer-A (EU),WH-02,2024-08-05,2024-09-21,18000,Completed,synthetic
+PROD-00213,Chino Pant,Buyer-D (JP),WH-04,2024-08-10,2024-10-14,8000,Completed,synthetic
+PROD-00214,Polo Shirt,Buyer-E (AU),WH-03,2024-08-01,2024-09-24,18000,Completed,synthetic
+PROD-00215,Tank Top,Buyer-C (UK),WH-01,2024-08-21,2024-10-11,2000,Completed,synthetic
+PROD-00216,Basic Tee,Buyer-C (UK),WH-04,2024-08-23,2024-10-25,18000,Completed,synthetic
+PROD-00217,Hoodie,Buyer-D (JP),WH-04,2024-08-25,2024-10-04,5000,Completed,synthetic
+PROD-00218,Active Tee,Buyer-D (JP),WH-01,2024-08-23,2024-10-13,12000,Completed,synthetic
+PROD-00219,Henley,Buyer-C (UK),WH-04,2024-08-24,2024-10-14,5000,Completed,synthetic
+PROD-00220,Denim Jacket,Buyer-E (AU),WH-03,2024-08-19,2024-10-21,2000,Completed,synthetic
+PROD-00221,Active Tee,Buyer-E (AU),WH-04,2024-08-05,2024-09-29,12000,Completed,synthetic
+PROD-00222,Tank Top,Buyer-C (UK),WH-03,2024-08-06,2024-09-21,2000,Completed,synthetic
+PROD-00223,Kids Set,Buyer-B (US),WH-02,2024-09-21,2024-11-04,8000,Completed,synthetic
+PROD-00224,Hoodie,Buyer-B (US),WH-01,2024-09-26,2024-11-10,12000,Completed,synthetic
+PROD-00225,Active Tee,Buyer-B (US),WH-04,2024-09-05,2024-11-19,2000,Cancelled,synthetic
+PROD-00226,Basic Tee,Buyer-B (US),WH-01,2024-09-11,2024-11-24,12000,Completed,synthetic
+PROD-00227,Active Tee,Buyer-D (JP),WH-01,2024-09-05,2024-11-19,12000,Completed,synthetic
+PROD-00228,Tank Top,Buyer-B (US),WH-04,2024-09-17,2024-11-18,18000,Completed,synthetic
+PROD-00229,Henley,Buyer-C (UK),WH-01,2024-09-19,2024-11-21,5000,Completed,synthetic
+PROD-00230,Active Tee,Buyer-B (US),WH-03,2024-09-01,2024-10-15,8000,Completed,synthetic
+PROD-00231,Denim Jacket,Buyer-A (EU),WH-02,2024-09-12,2024-10-18,12000,Completed,synthetic
+PROD-00232,Kids Set,Buyer-D (JP),WH-01,2024-09-11,2024-11-20,5000,Completed,synthetic
+PROD-00233,Denim Jacket,Buyer-D (JP),WH-03,2024-09-15,2024-11-24,3000,Completed,synthetic
+PROD-00234,Henley,Buyer-B (US),WH-01,2024-09-24,2024-11-29,18000,Completed,synthetic
+PROD-00235,Active Tee,Buyer-D (JP),WH-03,2024-09-16,2024-11-25,2000,Completed,synthetic
+PROD-00236,Sweatshirt,Buyer-E (AU),WH-01,2024-09-24,2024-11-17,3000,Cancelled,synthetic
+PROD-00237,Hoodie,Buyer-A (EU),WH-04,2024-09-24,2024-11-01,12000,Completed,synthetic
+PROD-00238,Sweatshirt,Buyer-A (EU),WH-02,2024-09-09,2024-11-23,8000,Completed,synthetic
+PROD-00239,Hoodie,Buyer-E (AU),WH-01,2024-10-05,2024-11-18,18000,Cancelled,synthetic
+PROD-00240,Active Tee,Buyer-A (EU),WH-01,2024-10-23,2024-12-20,3000,Completed,synthetic
+PROD-00241,Sweatshirt,Buyer-C (UK),WH-03,2024-10-08,2024-12-01,12000,Completed,synthetic
+PROD-00242,Denim Jacket,Buyer-D (JP),WH-01,2024-10-07,2024-12-16,5000,Completed,synthetic
+PROD-00243,Kids Set,Buyer-A (EU),WH-04,2024-10-07,2024-11-21,12000,Completed,synthetic
+PROD-00244,Henley,Buyer-D (JP),WH-04,2024-10-15,2024-12-28,3000,Completed,synthetic
+PROD-00245,Jogger,Buyer-C (UK),WH-02,2024-10-11,2024-11-30,5000,Completed,synthetic
+PROD-00246,Jogger,Buyer-C (UK),WH-02,2024-10-28,2024-12-05,2000,Completed,synthetic
+PROD-00247,Denim Jacket,Buyer-D (JP),WH-02,2024-10-10,2024-11-24,12000,Completed,synthetic
+PROD-00248,Henley,Buyer-A (EU),WH-02,2024-10-15,2024-12-04,3000,Completed,synthetic
+PROD-00249,Tank Top,Buyer-C (UK),WH-04,2024-10-13,2024-11-18,8000,Completed,synthetic
+PROD-00250,Denim Jacket,Buyer-D (JP),WH-03,2024-10-02,2024-12-03,5000,Cancelled,synthetic
+PROD-00251,Legging,Buyer-D (JP),WH-02,2024-10-27,2025-01-10,8000,Completed,synthetic
+PROD-00252,Legging,Buyer-E (AU),WH-01,2024-10-22,2024-12-19,8000,Completed,synthetic
+PROD-00253,Chino Pant,Buyer-E (AU),WH-02,2024-10-04,2024-12-01,18000,Completed,synthetic
+PROD-00254,Polo Shirt,Buyer-A (EU),WH-02,2024-10-10,2024-12-21,5000,Completed,synthetic
+PROD-00255,Sweatshirt,Buyer-B (US),WH-04,2024-11-06,2025-01-03,8000,Completed,synthetic
+PROD-00256,Jogger,Buyer-D (JP),WH-03,2024-11-01,2024-12-12,5000,Cancelled,synthetic
+PROD-00257,Polo Shirt,Buyer-E (AU),WH-04,2024-11-03,2025-01-10,3000,Completed,synthetic
+PROD-00258,Chino Pant,Buyer-E (AU),WH-01,2024-11-28,2025-02-09,3000,Cancelled,synthetic
+PROD-00259,Basic Tee,Buyer-C (UK),WH-03,2024-11-04,2025-01-04,8000,Completed,synthetic
+PROD-00260,Jogger,Buyer-E (AU),WH-03,2024-11-12,2025-01-12,3000,Completed,synthetic
+PROD-00261,Henley,Buyer-A (EU),WH-01,2024-11-21,2024-12-26,3000,Completed,synthetic
+PROD-00262,Active Tee,Buyer-B (US),WH-04,2024-11-12,2025-01-14,5000,Completed,synthetic
+PROD-00263,Chino Pant,Buyer-C (UK),WH-03,2024-11-24,2025-01-04,5000,Completed,synthetic
+PROD-00264,Legging,Buyer-D (JP),WH-03,2024-11-02,2024-12-22,5000,Completed,synthetic
+PROD-00265,Active Tee,Buyer-A (EU),WH-03,2024-11-18,2025-01-23,3000,Completed,synthetic
+PROD-00266,Henley,Buyer-B (US),WH-02,2024-11-02,2024-12-30,2000,Completed,synthetic
+PROD-00267,Sweatshirt,Buyer-A (EU),WH-03,2024-11-09,2024-12-26,12000,Completed,synthetic
+PROD-00268,Basic Tee,Buyer-D (JP),WH-02,2024-11-27,2025-02-01,3000,Cancelled,synthetic
+PROD-00269,Active Tee,Buyer-E (AU),WH-02,2024-11-25,2025-01-04,18000,Completed,synthetic
+PROD-00270,Tank Top,Buyer-C (UK),WH-01,2024-12-08,2025-02-02,8000,Completed,synthetic
+PROD-00271,Hoodie,Buyer-D (JP),WH-01,2024-12-04,2025-01-09,18000,Completed,synthetic
+PROD-00272,Active Tee,Buyer-B (US),WH-04,2024-12-14,2025-02-26,12000,Completed,synthetic
+PROD-00273,Hoodie,Buyer-A (EU),WH-03,2024-12-10,2025-02-11,12000,Completed,synthetic
+PROD-00274,Sweatshirt,Buyer-B (US),WH-04,2024-12-21,2025-02-15,12000,Completed,synthetic
+PROD-00275,Basic Tee,Buyer-C (UK),WH-01,2024-12-27,2025-02-26,5000,Completed,synthetic
+PROD-00276,Tank Top,Buyer-A (EU),WH-03,2024-12-28,2025-02-02,12000,Completed,synthetic
+PROD-00277,Polo Shirt,Buyer-C (UK),WH-03,2024-12-21,2025-01-28,12000,Cancelled,synthetic
+PROD-00278,Tank Top,Buyer-D (JP),WH-04,2024-12-15,2025-01-29,12000,Completed,synthetic
+PROD-00279,Chino Pant,Buyer-E (AU),WH-03,2024-12-01,2025-01-21,8000,Completed,synthetic
+PROD-00280,Active Tee,Buyer-C (UK),WH-02,2024-12-15,2025-01-25,3000,Completed,synthetic
+PROD-00281,Sweatshirt,Buyer-E (AU),WH-04,2024-12-08,2025-01-27,8000,Completed,synthetic
+PROD-00282,Chino Pant,Buyer-B (US),WH-02,2024-12-24,2025-02-01,2000,Completed,synthetic
+PROD-00283,Tank Top,Buyer-E (AU),WH-03,2024-12-21,2025-02-15,3000,Completed,synthetic
+PROD-00284,Legging,Buyer-E (AU),WH-02,2024-12-27,2025-03-08,3000,Completed,synthetic
+PROD-00285,Legging,Buyer-A (EU),WH-01,2025-01-26,2025-03-15,5000,Completed,synthetic
+PROD-00286,Henley,Buyer-E (AU),WH-02,2025-01-26,2025-03-08,3000,Completed,synthetic
+PROD-00287,Denim Jacket,Buyer-C (UK),WH-02,2025-01-12,2025-03-04,8000,Completed,synthetic
+PROD-00288,Kids Set,Buyer-E (AU),WH-02,2025-01-06,2025-03-21,3000,Completed,synthetic
+PROD-00289,Legging,Buyer-C (UK),WH-02,2025-01-01,2025-02-21,12000,Completed,synthetic
+PROD-00290,Polo Shirt,Buyer-B (US),WH-02,2025-01-01,2025-02-28,18000,Completed,synthetic
+PROD-00291,Tank Top,Buyer-C (UK),WH-01,2025-01-07,2025-02-26,2000,Cancelled,synthetic
+PROD-00292,Active Tee,Buyer-E (AU),WH-04,2025-01-03,2025-03-10,3000,Completed,synthetic
+PROD-00293,Henley,Buyer-B (US),WH-02,2025-01-20,2025-02-26,18000,Completed,synthetic
+PROD-00294,Chino Pant,Buyer-C (UK),WH-03,2025-01-18,2025-03-18,5000,Completed,synthetic
+PROD-00295,Active Tee,Buyer-A (EU),WH-02,2025-01-27,2025-03-17,18000,Completed,synthetic
+PROD-00296,Jogger,Buyer-C (UK),WH-02,2025-01-04,2025-02-13,8000,Completed,synthetic
+PROD-00297,Kids Set,Buyer-D (JP),WH-02,2025-01-22,2025-03-08,3000,Completed,synthetic
+PROD-00298,Henley,Buyer-C (UK),WH-03,2025-01-02,2025-03-15,2000,Completed,synthetic
+PROD-00299,Sweatshirt,Buyer-D (JP),WH-02,2025-01-21,2025-04-03,2000,Completed,synthetic
+PROD-00300,Hoodie,Buyer-A (EU),WH-04,2025-01-28,2025-03-17,18000,Completed,synthetic
+PROD-00301,Chino Pant,Buyer-D (JP),WH-01,2025-01-27,2025-03-19,2000,Completed,synthetic
+PROD-00302,Denim Jacket,Buyer-E (AU),WH-01,2025-01-06,2025-02-27,12000,Completed,synthetic
+PROD-00303,Denim Jacket,Buyer-E (AU),WH-04,2025-01-12,2025-03-13,2000,Completed,synthetic
+PROD-00304,Denim Jacket,Buyer-E (AU),WH-04,2025-01-01,2025-02-24,5000,Completed,synthetic
+PROD-00305,Polo Shirt,Buyer-B (US),WH-02,2025-01-23,2025-03-12,8000,Completed,synthetic
+PROD-00306,Kids Set,Buyer-B (US),WH-02,2025-01-27,2025-03-28,5000,Completed,synthetic
+PROD-00307,Henley,Buyer-A (EU),WH-01,2025-01-14,2025-03-04,18000,Cancelled,synthetic
+PROD-00308,Tank Top,Buyer-C (UK),WH-03,2025-01-06,2025-03-09,2000,Completed,synthetic
+PROD-00309,Chino Pant,Buyer-B (US),WH-01,2025-02-23,2025-04-09,12000,Completed,synthetic
+PROD-00310,Basic Tee,Buyer-D (JP),WH-01,2025-02-07,2025-04-08,18000,Completed,synthetic
+PROD-00311,Chino Pant,Buyer-C (UK),WH-01,2025-02-26,2025-04-08,8000,Completed,synthetic
+PROD-00312,Basic Tee,Buyer-E (AU),WH-04,2025-02-20,2025-04-10,8000,Completed,synthetic
+PROD-00313,Tank Top,Buyer-A (EU),WH-02,2025-02-13,2025-04-24,2000,Completed,synthetic
+PROD-00314,Polo Shirt,Buyer-E (AU),WH-03,2025-02-09,2025-04-07,3000,Completed,synthetic
+PROD-00315,Legging,Buyer-C (UK),WH-02,2025-02-18,2025-03-25,12000,Completed,synthetic
+PROD-00316,Henley,Buyer-A (EU),WH-02,2025-02-14,2025-04-13,2000,Completed,synthetic
+PROD-00317,Hoodie,Buyer-C (UK),WH-03,2025-02-11,2025-04-22,2000,Completed,synthetic
+PROD-00318,Sweatshirt,Buyer-D (JP),WH-03,2025-02-06,2025-04-22,5000,Completed,synthetic
+PROD-00319,Henley,Buyer-D (JP),WH-03,2025-02-26,2025-04-26,5000,Completed,synthetic
+PROD-00320,Jogger,Buyer-A (EU),WH-01,2025-02-01,2025-03-13,3000,Completed,synthetic
+PROD-00321,Chino Pant,Buyer-A (EU),WH-02,2025-02-15,2025-04-13,12000,Completed,synthetic
+PROD-00322,Basic Tee,Buyer-E (AU),WH-01,2025-03-14,2025-04-21,8000,Completed,synthetic
+PROD-00323,Kids Set,Buyer-D (JP),WH-01,2025-03-10,2025-04-24,18000,Completed,synthetic
+PROD-00324,Legging,Buyer-A (EU),WH-03,2025-03-15,2025-05-12,3000,Completed,synthetic
+PROD-00325,Legging,Buyer-B (US),WH-03,2025-03-24,2025-05-21,18000,Completed,synthetic
+PROD-00326,Denim Jacket,Buyer-B (US),WH-04,2025-03-13,2025-04-24,5000,Cancelled,synthetic
+PROD-00327,Hoodie,Buyer-B (US),WH-04,2025-03-17,2025-04-28,5000,Completed,synthetic
+PROD-00328,Henley,Buyer-B (US),WH-04,2025-03-26,2025-05-14,5000,Completed,synthetic
+PROD-00329,Hoodie,Buyer-C (UK),WH-02,2025-03-03,2025-05-06,5000,Completed,synthetic
+PROD-00330,Kids Set,Buyer-B (US),WH-02,2025-03-17,2025-04-21,12000,Completed,synthetic
+PROD-00331,Polo Shirt,Buyer-A (EU),WH-02,2025-03-13,2025-05-18,2000,Completed,synthetic
+PROD-00332,Henley,Buyer-E (AU),WH-02,2025-03-05,2025-04-10,3000,Completed,synthetic
+PROD-00333,Basic Tee,Buyer-D (JP),WH-01,2025-03-27,2025-05-21,3000,Cancelled,synthetic
+PROD-00334,Henley,Buyer-D (JP),WH-04,2025-03-08,2025-05-05,12000,Cancelled,synthetic
+PROD-00335,Basic Tee,Buyer-A (EU),WH-04,2025-03-06,2025-05-19,18000,Completed,synthetic
+PROD-00336,Basic Tee,Buyer-B (US),WH-02,2025-03-04,2025-04-15,3000,Completed,synthetic
+PROD-00337,Jogger,Buyer-C (UK),WH-04,2025-03-27,2025-05-28,3000,Completed,synthetic
+PROD-00338,Legging,Buyer-E (AU),WH-02,2025-03-02,2025-05-05,18000,Completed,synthetic
+PROD-00339,Kids Set,Buyer-E (AU),WH-01,2025-03-13,2025-05-02,12000,Completed,synthetic
+PROD-00340,Basic Tee,Buyer-E (AU),WH-02,2025-03-06,2025-05-08,2000,Completed,synthetic
+PROD-00341,Chino Pant,Buyer-E (AU),WH-04,2025-03-28,2025-05-27,5000,Cancelled,synthetic
+PROD-00342,Tank Top,Buyer-B (US),WH-02,2025-03-10,2025-04-30,8000,Completed,synthetic
+PROD-00343,Basic Tee,Buyer-B (US),WH-02,2025-03-27,2025-05-15,5000,Completed,synthetic
+PROD-00344,Tank Top,Buyer-D (JP),WH-01,2025-03-08,2025-05-11,3000,Completed,synthetic
+PROD-00345,Polo Shirt,Buyer-B (US),WH-03,2025-03-07,2025-04-25,2000,Completed,synthetic
+PROD-00346,Active Tee,Buyer-D (JP),WH-01,2025-03-27,2025-05-21,8000,Cancelled,synthetic
+PROD-00347,Tank Top,Buyer-C (UK),WH-04,2025-03-13,2025-05-19,12000,Completed,synthetic
+PROD-00348,Hoodie,Buyer-E (AU),WH-03,2025-03-23,2025-05-17,5000,Completed,synthetic
+PROD-00349,Denim Jacket,Buyer-A (EU),WH-03,2025-03-01,2025-04-15,5000,Completed,synthetic
+PROD-00350,Denim Jacket,Buyer-D (JP),WH-02,2025-03-09,2025-05-13,3000,Completed,synthetic
+PROD-00351,Polo Shirt,Buyer-B (US),WH-02,2025-03-07,2025-05-15,18000,Completed,synthetic
+PROD-00352,Hoodie,Buyer-E (AU),WH-01,2025-03-02,2025-05-08,8000,Completed,synthetic
+PROD-00353,Polo Shirt,Buyer-A (EU),WH-01,2025-03-10,2025-05-02,18000,Cancelled,synthetic
+PROD-00354,Legging,Buyer-B (US),WH-01,2025-03-02,2025-04-16,2000,Completed,synthetic
+PROD-00355,Kids Set,Buyer-D (JP),WH-02,2025-03-28,2025-05-15,12000,Completed,synthetic
+PROD-00356,Henley,Buyer-A (EU),WH-04,2025-03-11,2025-05-10,18000,Completed,synthetic
+PROD-00357,Denim Jacket,Buyer-B (US),WH-03,2025-03-12,2025-04-17,18000,Completed,synthetic
+PROD-00358,Denim Jacket,Buyer-E (AU),WH-03,2025-04-26,2025-06-30,3000,Completed,synthetic
+PROD-00359,Tank Top,Buyer-B (US),WH-04,2025-04-19,2025-06-06,2000,Completed,synthetic
+PROD-00360,Kids Set,Buyer-D (JP),WH-03,2025-04-20,2025-07-01,18000,Cancelled,synthetic
+PROD-00361,Polo Shirt,Buyer-C (UK),WH-03,2025-04-09,2025-05-27,5000,Completed,synthetic
+PROD-00362,Kids Set,Buyer-A (EU),WH-01,2025-04-09,2025-05-15,5000,Completed,synthetic
+PROD-00363,Polo Shirt,Buyer-C (UK),WH-04,2025-04-07,2025-06-14,8000,Completed,synthetic
+PROD-00364,Chino Pant,Buyer-B (US),WH-01,2025-04-22,2025-06-26,3000,Cancelled,synthetic
+PROD-00365,Sweatshirt,Buyer-C (UK),WH-04,2025-04-11,2025-06-19,18000,Completed,synthetic
+PROD-00366,Chino Pant,Buyer-C (UK),WH-02,2025-04-06,2025-06-19,12000,Completed,synthetic
+PROD-00367,Sweatshirt,Buyer-D (JP),WH-02,2025-04-24,2025-06-16,3000,Completed,synthetic
+PROD-00368,Basic Tee,Buyer-E (AU),WH-03,2025-04-18,2025-06-27,8000,Completed,synthetic
+PROD-00369,Chino Pant,Buyer-E (AU),WH-04,2025-04-04,2025-05-12,2000,Completed,synthetic
+PROD-00370,Hoodie,Buyer-B (US),WH-01,2025-04-21,2025-05-31,8000,Cancelled,synthetic
+PROD-00371,Tank Top,Buyer-A (EU),WH-02,2025-04-07,2025-05-21,12000,Completed,synthetic
+PROD-00372,Chino Pant,Buyer-D (JP),WH-01,2025-04-06,2025-05-29,8000,Completed,synthetic
+PROD-00373,Kids Set,Buyer-E (AU),WH-01,2025-04-02,2025-05-19,8000,Completed,synthetic
+PROD-00374,Hoodie,Buyer-A (EU),WH-04,2025-04-22,2025-06-18,18000,Completed,synthetic
+PROD-00375,Jogger,Buyer-B (US),WH-04,2025-04-16,2025-05-23,5000,Completed,synthetic
+PROD-00376,Polo Shirt,Buyer-C (UK),WH-01,2025-04-04,2025-05-14,12000,Completed,synthetic
+PROD-00377,Hoodie,Buyer-B (US),WH-01,2025-04-23,2025-06-11,12000,Completed,synthetic
+PROD-00378,Polo Shirt,Buyer-B (US),WH-01,2025-04-22,2025-07-06,8000,Completed,synthetic
+PROD-00379,Henley,Buyer-A (EU),WH-03,2025-04-10,2025-06-03,8000,Completed,synthetic
+PROD-00380,Jogger,Buyer-D (JP),WH-04,2025-04-01,2025-05-30,12000,Completed,synthetic
+PROD-00381,Kids Set,Buyer-C (UK),WH-04,2025-04-17,2025-06-21,5000,Completed,synthetic
+PROD-00382,Sweatshirt,Buyer-C (UK),WH-03,2025-04-28,2025-06-05,5000,Completed,synthetic
+PROD-00383,Tank Top,Buyer-A (EU),WH-01,2025-04-13,2025-06-09,8000,Cancelled,synthetic
+PROD-00384,Polo Shirt,Buyer-E (AU),WH-01,2025-04-23,2025-06-25,3000,Completed,synthetic
+PROD-00385,Basic Tee,Buyer-D (JP),WH-02,2025-04-23,2025-06-07,2000,Completed,synthetic
+PROD-00386,Denim Jacket,Buyer-C (UK),WH-01,2025-04-18,2025-06-06,3000,Completed,synthetic
+PROD-00387,Denim Jacket,Buyer-C (UK),WH-04,2025-04-18,2025-06-17,5000,Completed,synthetic
+PROD-00388,Henley,Buyer-D (JP),WH-01,2025-04-10,2025-06-22,2000,Completed,synthetic
+PROD-00389,Polo Shirt,Buyer-B (US),WH-03,2025-04-11,2025-06-19,18000,Completed,synthetic
+PROD-00390,Denim Jacket,Buyer-C (UK),WH-01,2025-04-07,2025-05-31,2000,Cancelled,synthetic
+PROD-00391,Polo Shirt,Buyer-B (US),WH-02,2025-04-05,2025-05-31,8000,Completed,synthetic
+PROD-00392,Legging,Buyer-A (EU),WH-02,2025-04-09,2025-06-16,2000,Completed,synthetic
+PROD-00393,Basic Tee,Buyer-E (AU),WH-03,2025-05-27,2025-07-24,5000,Completed,synthetic
+PROD-00394,Jogger,Buyer-B (US),WH-04,2025-05-03,2025-06-21,8000,Completed,synthetic
+PROD-00395,Jogger,Buyer-E (AU),WH-04,2025-05-16,2025-07-13,18000,Completed,synthetic
+PROD-00396,Sweatshirt,Buyer-D (JP),WH-02,2025-05-10,2025-07-03,12000,Completed,synthetic
+PROD-00397,Sweatshirt,Buyer-C (UK),WH-04,2025-05-24,2025-08-04,5000,Completed,synthetic
+PROD-00398,Tank Top,Buyer-A (EU),WH-01,2025-05-12,2025-07-19,18000,Completed,synthetic
+PROD-00399,Polo Shirt,Buyer-E (AU),WH-04,2025-05-16,2025-06-28,18000,Cancelled,synthetic
+PROD-00400,Active Tee,Buyer-C (UK),WH-03,2025-05-28,2025-08-07,2000,Completed,synthetic
+PROD-00401,Chino Pant,Buyer-B (US),WH-01,2025-05-22,2025-07-27,12000,Completed,synthetic
+PROD-00402,Kids Set,Buyer-D (JP),WH-03,2025-05-25,2025-07-27,12000,Cancelled,synthetic
+PROD-00403,Henley,Buyer-B (US),WH-03,2025-05-25,2025-07-31,12000,Completed,synthetic
+PROD-00404,Denim Jacket,Buyer-C (UK),WH-02,2025-05-21,2025-06-30,18000,Completed,synthetic
+PROD-00405,Sweatshirt,Buyer-D (JP),WH-02,2025-05-22,2025-08-03,5000,Completed,synthetic
+PROD-00406,Henley,Buyer-D (JP),WH-03,2025-05-12,2025-07-02,3000,Completed,synthetic
+PROD-00407,Kids Set,Buyer-E (AU),WH-01,2025-05-09,2025-07-07,3000,Completed,synthetic
+PROD-00408,Henley,Buyer-D (JP),WH-03,2025-05-25,2025-07-24,12000,Cancelled,synthetic
+PROD-00409,Polo Shirt,Buyer-A (EU),WH-01,2025-05-07,2025-06-24,5000,Completed,synthetic
+PROD-00410,Sweatshirt,Buyer-A (EU),WH-04,2025-05-22,2025-07-24,5000,Completed,synthetic
+PROD-00411,Active Tee,Buyer-B (US),WH-04,2025-05-03,2025-06-09,12000,Cancelled,synthetic
+PROD-00412,Kids Set,Buyer-A (EU),WH-04,2025-05-11,2025-07-15,2000,Completed,synthetic
+PROD-00413,Denim Jacket,Buyer-A (EU),WH-01,2025-05-21,2025-06-28,8000,Completed,synthetic
+PROD-00414,Henley,Buyer-A (EU),WH-02,2025-05-25,2025-07-14,18000,Completed,synthetic
+PROD-00415,Henley,Buyer-C (UK),WH-01,2025-05-18,2025-07-06,18000,Completed,synthetic
+PROD-00416,Basic Tee,Buyer-E (AU),WH-04,2025-05-24,2025-07-06,18000,Completed,synthetic
+PROD-00417,Kids Set,Buyer-A (EU),WH-02,2025-05-19,2025-07-03,2000,Cancelled,synthetic
+PROD-00418,Legging,Buyer-E (AU),WH-04,2025-05-12,2025-06-29,18000,Completed,synthetic
+PROD-00419,Legging,Buyer-A (EU),WH-01,2025-05-05,2025-07-02,3000,Completed,synthetic
+PROD-00420,Denim Jacket,Buyer-A (EU),WH-01,2025-05-11,2025-07-21,18000,Completed,synthetic
+PROD-00421,Henley,Buyer-D (JP),WH-02,2025-05-08,2025-07-12,18000,Completed,synthetic
+PROD-00422,Kids Set,Buyer-B (US),WH-04,2025-05-16,2025-07-04,3000,Completed,synthetic
+PROD-00423,Kids Set,Buyer-E (AU),WH-04,2025-05-11,2025-07-24,8000,Completed,synthetic
+PROD-00424,Henley,Buyer-C (UK),WH-01,2025-05-21,2025-06-28,8000,Completed,synthetic
+PROD-00425,Denim Jacket,Buyer-C (UK),WH-01,2025-05-10,2025-07-04,12000,Completed,synthetic
+PROD-00426,Hoodie,Buyer-A (EU),WH-03,2025-05-13,2025-06-27,2000,Completed,synthetic
+PROD-00427,Henley,Buyer-E (AU),WH-04,2025-05-23,2025-07-28,8000,Completed,synthetic
+PROD-00428,Jogger,Buyer-A (EU),WH-04,2025-05-05,2025-06-12,3000,Completed,synthetic
+PROD-00429,Chino Pant,Buyer-E (AU),WH-03,2025-05-09,2025-07-22,2000,Completed,synthetic
+PROD-00430,Tank Top,Buyer-E (AU),WH-01,2025-06-23,2025-08-10,12000,Completed,synthetic
+PROD-00431,Hoodie,Buyer-A (EU),WH-04,2025-06-08,2025-07-21,5000,Completed,synthetic
+PROD-00432,Tank Top,Buyer-D (JP),WH-02,2025-06-21,2025-08-02,5000,Completed,synthetic
+PROD-00433,Legging,Buyer-A (EU),WH-02,2025-06-24,2025-08-11,5000,Completed,synthetic
+PROD-00434,Sweatshirt,Buyer-A (EU),WH-04,2025-06-19,2025-08-01,5000,Cancelled,synthetic
+PROD-00435,Kids Set,Buyer-B (US),WH-02,2025-06-28,2025-08-17,8000,Completed,synthetic
+PROD-00436,Chino Pant,Buyer-B (US),WH-02,2025-06-07,2025-07-20,18000,Completed,synthetic
+PROD-00437,Jogger,Buyer-D (JP),WH-03,2025-06-19,2025-08-05,12000,Completed,synthetic
+PROD-00438,Tank Top,Buyer-D (JP),WH-03,2025-06-19,2025-08-17,2000,Completed,synthetic
+PROD-00439,Jogger,Buyer-D (JP),WH-04,2025-06-25,2025-08-19,5000,Completed,synthetic
+PROD-00440,Henley,Buyer-D (JP),WH-04,2025-06-28,2025-08-14,18000,Completed,synthetic
+PROD-00441,Denim Jacket,Buyer-B (US),WH-01,2025-06-08,2025-08-12,2000,Completed,synthetic
+PROD-00442,Henley,Buyer-E (AU),WH-03,2025-06-27,2025-09-10,3000,Completed,synthetic
+PROD-00443,Hoodie,Buyer-C (UK),WH-01,2025-06-13,2025-08-23,2000,Completed,synthetic
+PROD-00444,Kids Set,Buyer-E (AU),WH-04,2025-06-01,2025-07-11,5000,Completed,synthetic
+PROD-00445,Basic Tee,Buyer-B (US),WH-01,2025-06-20,2025-08-12,12000,Completed,synthetic
+PROD-00446,Denim Jacket,Buyer-A (EU),WH-01,2025-06-05,2025-07-20,5000,Completed,synthetic
+PROD-00447,Active Tee,Buyer-B (US),WH-03,2025-06-06,2025-07-18,3000,Completed,synthetic
+PROD-00448,Legging,Buyer-D (JP),WH-03,2025-06-17,2025-08-15,12000,Completed,synthetic
+PROD-00449,Henley,Buyer-E (AU),WH-02,2025-06-09,2025-08-11,2000,Completed,synthetic
+PROD-00450,Tank Top,Buyer-A (EU),WH-03,2025-06-02,2025-07-09,2000,Completed,synthetic
+PROD-00451,Chino Pant,Buyer-B (US),WH-01,2025-06-20,2025-07-26,8000,Completed,synthetic
+PROD-00452,Active Tee,Buyer-E (AU),WH-02,2025-06-04,2025-08-06,3000,Completed,synthetic
+PROD-00453,Polo Shirt,Buyer-A (EU),WH-04,2025-06-01,2025-07-30,8000,Completed,synthetic
+PROD-00454,Denim Jacket,Buyer-B (US),WH-03,2025-06-10,2025-08-04,8000,Completed,synthetic
+PROD-00455,Henley,Buyer-E (AU),WH-02,2025-07-01,2025-08-23,2000,Completed,synthetic
+PROD-00456,Legging,Buyer-D (JP),WH-02,2025-07-01,2025-08-22,12000,Completed,synthetic
+PROD-00457,Active Tee,Buyer-A (EU),WH-01,2025-07-10,2025-08-17,5000,Completed,synthetic
+PROD-00458,Kids Set,Buyer-A (EU),WH-03,2025-07-02,2025-08-15,2000,Completed,synthetic
+PROD-00459,Henley,Buyer-E (AU),WH-03,2025-07-19,2025-09-04,18000,Completed,synthetic
+PROD-00460,Kids Set,Buyer-B (US),WH-04,2025-07-18,2025-08-22,8000,Completed,synthetic
+PROD-00461,Denim Jacket,Buyer-D (JP),WH-02,2025-07-16,2025-08-27,8000,Completed,synthetic
+PROD-00462,Legging,Buyer-E (AU),WH-04,2025-07-04,2025-09-04,8000,Completed,synthetic
+PROD-00463,Henley,Buyer-A (EU),WH-03,2025-07-02,2025-08-08,18000,Completed,synthetic
+PROD-00464,Polo Shirt,Buyer-C (UK),WH-04,2025-07-16,2025-09-13,12000,Cancelled,synthetic
+PROD-00465,Legging,Buyer-A (EU),WH-04,2025-07-26,2025-10-06,2000,Cancelled,synthetic
+PROD-00466,Kids Set,Buyer-B (US),WH-01,2025-07-17,2025-08-25,12000,Completed,synthetic
+PROD-00467,Jogger,Buyer-E (AU),WH-02,2025-07-22,2025-08-30,18000,Completed,synthetic
+PROD-00468,Henley,Buyer-A (EU),WH-03,2025-07-21,2025-09-19,2000,Completed,synthetic
+PROD-00469,Jogger,Buyer-B (US),WH-01,2025-07-24,2025-09-26,18000,Completed,synthetic
+PROD-00470,Jogger,Buyer-C (UK),WH-03,2025-07-20,2025-08-25,8000,Completed,synthetic
+PROD-00471,Chino Pant,Buyer-D (JP),WH-01,2025-07-03,2025-09-16,18000,Completed,synthetic
+PROD-00472,Denim Jacket,Buyer-C (UK),WH-03,2025-07-23,2025-09-11,12000,Completed,synthetic
+PROD-00473,Henley,Buyer-D (JP),WH-04,2025-07-09,2025-09-16,2000,Completed,synthetic
+PROD-00474,Sweatshirt,Buyer-B (US),WH-03,2025-07-17,2025-08-22,5000,Completed,synthetic
+PROD-00475,Hoodie,Buyer-E (AU),WH-04,2025-07-07,2025-08-23,5000,Completed,synthetic
+PROD-00476,Active Tee,Buyer-B (US),WH-04,2025-07-20,2025-09-07,5000,Completed,synthetic
+PROD-00477,Legging,Buyer-A (EU),WH-01,2025-07-19,2025-08-28,3000,Completed,synthetic
+PROD-00478,Tank Top,Buyer-A (EU),WH-02,2025-07-25,2025-09-09,8000,Completed,synthetic
+PROD-00479,Hoodie,Buyer-B (US),WH-02,2025-07-22,2025-09-12,2000,Completed,synthetic
+PROD-00480,Denim Jacket,Buyer-B (US),WH-03,2025-07-15,2025-09-26,8000,Completed,synthetic
+PROD-00481,Jogger,Buyer-C (UK),WH-04,2025-07-20,2025-08-28,3000,Cancelled,synthetic
+PROD-00482,Henley,Buyer-E (AU),WH-03,2025-07-28,2025-09-06,12000,Completed,synthetic
+PROD-00483,Polo Shirt,Buyer-A (EU),WH-02,2025-07-15,2025-09-08,3000,Completed,synthetic
+PROD-00484,Tank Top,Buyer-A (EU),WH-03,2025-07-05,2025-08-12,2000,Completed,synthetic
+PROD-00485,Jogger,Buyer-B (US),WH-04,2025-07-25,2025-10-05,3000,Completed,synthetic
+PROD-00486,Jogger,Buyer-A (EU),WH-01,2025-07-03,2025-08-26,8000,Completed,synthetic
+PROD-00487,Active Tee,Buyer-B (US),WH-01,2025-08-13,2025-10-19,8000,Completed,synthetic
+PROD-00488,Basic Tee,Buyer-B (US),WH-03,2025-08-16,2025-10-26,18000,Completed,synthetic
+PROD-00489,Active Tee,Buyer-A (EU),WH-01,2025-08-15,2025-10-16,18000,Completed,synthetic
+PROD-00490,Legging,Buyer-E (AU),WH-03,2025-08-23,2025-11-06,3000,Completed,synthetic
+PROD-00491,Legging,Buyer-A (EU),WH-03,2025-08-02,2025-09-21,3000,Cancelled,synthetic
+PROD-00492,Jogger,Buyer-E (AU),WH-04,2025-08-18,2025-10-13,12000,Completed,synthetic
+PROD-00493,Legging,Buyer-D (JP),WH-02,2025-08-07,2025-10-07,3000,Completed,synthetic
+PROD-00494,Legging,Buyer-B (US),WH-03,2025-08-05,2025-10-07,12000,Completed,synthetic
+PROD-00495,Kids Set,Buyer-D (JP),WH-03,2025-08-03,2025-09-29,5000,Completed,synthetic
+PROD-00496,Tank Top,Buyer-E (AU),WH-01,2025-08-24,2025-10-21,3000,Completed,synthetic
+PROD-00497,Basic Tee,Buyer-C (UK),WH-02,2025-08-23,2025-10-05,12000,Completed,synthetic
+PROD-00498,Chino Pant,Buyer-C (UK),WH-04,2025-08-24,2025-10-08,18000,Completed,synthetic
+PROD-00499,Chino Pant,Buyer-C (UK),WH-01,2025-08-26,2025-10-04,12000,Completed,synthetic
+PROD-00500,Hoodie,Buyer-E (AU),WH-04,2025-08-07,2025-09-22,5000,Completed,synthetic
+PROD-00501,Chino Pant,Buyer-C (UK),WH-04,2025-08-12,2025-10-06,12000,Completed,synthetic
+PROD-00502,Polo Shirt,Buyer-A (EU),WH-01,2025-08-20,2025-10-20,18000,Completed,synthetic
+PROD-00503,Jogger,Buyer-E (AU),WH-04,2025-08-06,2025-10-16,18000,Completed,synthetic
+PROD-00504,Active Tee,Buyer-E (AU),WH-01,2025-08-23,2025-10-22,3000,Completed,synthetic
+PROD-00505,Henley,Buyer-E (AU),WH-04,2025-08-12,2025-10-25,8000,Cancelled,synthetic
+PROD-00506,Henley,Buyer-A (EU),WH-03,2025-08-15,2025-10-12,12000,Completed,synthetic
+PROD-00507,Henley,Buyer-E (AU),WH-02,2025-08-17,2025-09-21,3000,Completed,synthetic
+PROD-00508,Active Tee,Buyer-A (EU),WH-04,2025-08-09,2025-10-23,2000,Completed,synthetic
+PROD-00509,Basic Tee,Buyer-A (EU),WH-04,2025-08-08,2025-10-18,18000,Completed,synthetic
+PROD-00510,Sweatshirt,Buyer-C (UK),WH-01,2025-08-26,2025-11-04,3000,Completed,synthetic
+PROD-00511,Basic Tee,Buyer-C (UK),WH-02,2025-08-16,2025-10-03,3000,Completed,synthetic
+PROD-00512,Polo Shirt,Buyer-B (US),WH-03,2025-08-18,2025-10-16,3000,Completed,synthetic
+PROD-00513,Kids Set,Buyer-B (US),WH-01,2025-08-26,2025-10-21,5000,Completed,synthetic
+PROD-00514,Denim Jacket,Buyer-A (EU),WH-02,2025-09-19,2025-11-22,8000,Completed,synthetic
+PROD-00515,Legging,Buyer-D (JP),WH-01,2025-09-01,2025-10-21,8000,Completed,synthetic
+PROD-00516,Polo Shirt,Buyer-D (JP),WH-04,2025-09-01,2025-10-22,5000,Completed,synthetic
+PROD-00517,Polo Shirt,Buyer-A (EU),WH-04,2025-09-09,2025-11-02,5000,Completed,synthetic
+PROD-00518,Jogger,Buyer-A (EU),WH-03,2025-09-26,2025-11-06,8000,Completed,synthetic
+PROD-00519,Kids Set,Buyer-E (AU),WH-02,2025-09-19,2025-11-09,2000,Completed,synthetic
+PROD-00520,Hoodie,Buyer-D (JP),WH-04,2025-09-15,2025-10-24,12000,Completed,synthetic
+PROD-00521,Active Tee,Buyer-A (EU),WH-03,2025-09-23,2025-11-22,3000,Completed,synthetic
+PROD-00522,Tank Top,Buyer-B (US),WH-02,2025-09-12,2025-11-19,5000,Completed,synthetic
+PROD-00523,Denim Jacket,Buyer-B (US),WH-04,2025-09-19,2025-11-26,12000,Completed,synthetic
+PROD-00524,Polo Shirt,Buyer-A (EU),WH-02,2025-09-22,2025-11-13,18000,Completed,synthetic
+PROD-00525,Denim Jacket,Buyer-A (EU),WH-01,2025-09-20,2025-10-31,18000,Completed,synthetic
+PROD-00526,Chino Pant,Buyer-B (US),WH-04,2025-09-19,2025-11-30,5000,Completed,synthetic
+PROD-00527,Kids Set,Buyer-D (JP),WH-04,2025-09-27,2025-11-11,3000,Completed,synthetic
+PROD-00528,Jogger,Buyer-C (UK),WH-04,2025-09-04,2025-10-23,5000,Completed,synthetic
+PROD-00529,Active Tee,Buyer-A (EU),WH-01,2025-09-23,2025-11-03,5000,Completed,synthetic
+PROD-00530,Henley,Buyer-D (JP),WH-04,2025-09-22,2025-11-26,8000,Completed,synthetic
+PROD-00531,Kids Set,Buyer-B (US),WH-03,2025-09-26,2025-12-09,5000,Completed,synthetic
+PROD-00532,Tank Top,Buyer-A (EU),WH-03,2025-09-25,2025-12-09,8000,Completed,synthetic
+PROD-00533,Kids Set,Buyer-E (AU),WH-03,2025-09-03,2025-10-18,2000,Completed,synthetic
+PROD-00534,Sweatshirt,Buyer-D (JP),WH-01,2025-10-08,2025-11-16,8000,Completed,synthetic
+PROD-00535,Kids Set,Buyer-B (US),WH-01,2025-10-27,2025-12-21,12000,Cancelled,synthetic
+PROD-00536,Denim Jacket,Buyer-A (EU),WH-01,2025-10-26,2025-12-18,8000,Completed,synthetic
+PROD-00537,Active Tee,Buyer-E (AU),WH-02,2025-10-03,2025-11-09,18000,Completed,synthetic
+PROD-00538,Basic Tee,Buyer-A (EU),WH-04,2025-10-26,2025-12-28,8000,Cancelled,synthetic
+PROD-00539,Polo Shirt,Buyer-C (UK),WH-03,2025-10-10,2025-12-05,5000,Completed,synthetic
+PROD-00540,Henley,Buyer-D (JP),WH-04,2025-10-12,2025-11-23,3000,Completed,synthetic
+PROD-00541,Denim Jacket,Buyer-E (AU),WH-02,2025-10-26,2025-12-24,2000,Completed,synthetic
+PROD-00542,Hoodie,Buyer-E (AU),WH-02,2025-10-12,2025-11-19,5000,Completed,synthetic
+PROD-00543,Active Tee,Buyer-E (AU),WH-01,2025-10-25,2025-12-24,18000,Completed,synthetic
+PROD-00544,Jogger,Buyer-A (EU),WH-03,2025-10-04,2025-12-18,8000,Completed,synthetic
+PROD-00545,Hoodie,Buyer-C (UK),WH-03,2025-11-16,2026-01-02,8000,In Progress,synthetic
+PROD-00546,Jogger,Buyer-A (EU),WH-04,2025-11-04,2025-12-28,12000,Completed,synthetic
+PROD-00547,Denim Jacket,Buyer-D (JP),WH-03,2025-11-25,2026-01-08,5000,Cancelled,synthetic
+PROD-00548,Tank Top,Buyer-D (JP),WH-01,2025-11-22,2026-01-02,8000,Completed,synthetic
+PROD-00549,Chino Pant,Buyer-E (AU),WH-03,2025-11-24,2026-01-30,18000,In Progress,synthetic
+PROD-00550,Tank Top,Buyer-A (EU),WH-03,2025-11-28,2026-01-04,5000,In Progress,synthetic
+PROD-00551,Legging,Buyer-D (JP),WH-02,2025-11-22,2026-01-31,8000,Completed,synthetic
+PROD-00552,Kids Set,Buyer-C (UK),WH-04,2025-11-19,2026-01-01,12000,Completed,synthetic
+PROD-00553,Jogger,Buyer-A (EU),WH-02,2025-11-02,2026-01-06,2000,Completed,synthetic
+PROD-00554,Legging,Buyer-A (EU),WH-01,2025-11-27,2026-01-29,8000,In Progress,synthetic
+PROD-00555,Hoodie,Buyer-D (JP),WH-02,2025-11-08,2026-01-08,18000,Completed,synthetic
+PROD-00556,Basic Tee,Buyer-D (JP),WH-01,2025-11-15,2026-01-18,12000,Completed,synthetic
+PROD-00557,Hoodie,Buyer-D (JP),WH-04,2025-11-03,2025-12-10,3000,Completed,synthetic
+PROD-00558,Henley,Buyer-A (EU),WH-04,2025-12-06,2026-02-01,5000,In Progress,synthetic
+PROD-00559,Polo Shirt,Buyer-B (US),WH-02,2025-12-27,2026-02-22,3000,In Progress,synthetic
+PROD-00560,Chino Pant,Buyer-D (JP),WH-02,2025-12-27,2026-03-07,12000,In Progress,synthetic
+PROD-00561,Chino Pant,Buyer-C (UK),WH-01,2025-12-16,2026-02-19,18000,In Progress,synthetic
+PROD-00562,Denim Jacket,Buyer-C (UK),WH-04,2025-12-06,2026-01-14,18000,In Progress,synthetic
+PROD-00563,Active Tee,Buyer-D (JP),WH-04,2025-12-22,2026-01-30,3000,In Progress,synthetic
+PROD-00564,Tank Top,Buyer-C (UK),WH-01,2025-12-11,2026-02-23,18000,In Progress,synthetic
+PROD-00565,Basic Tee,Buyer-B (US),WH-01,2025-12-11,2026-01-20,3000,In Progress,synthetic
+PROD-00566,Sweatshirt,Buyer-B (US),WH-04,2025-12-01,2026-01-05,18000,In Progress,synthetic
+PROD-00567,Legging,Buyer-D (JP),WH-02,2025-12-06,2026-01-11,12000,In Progress,synthetic
+PROD-00568,Jogger,Buyer-E (AU),WH-04,2025-12-27,2026-01-31,5000,In Progress,synthetic
+PROD-00569,Denim Jacket,Buyer-D (JP),WH-04,2025-12-09,2026-01-14,2000,In Progress,synthetic
+PROD-00570,Hoodie,Buyer-D (JP),WH-04,2025-12-15,2026-02-19,2000,In Progress,synthetic
+PROD-00571,Legging,Buyer-C (UK),WH-01,2025-12-10,2026-01-18,12000,In Progress,synthetic
+PROD-00572,Henley,Buyer-E (AU),WH-02,2025-12-01,2026-01-14,12000,In Progress,synthetic

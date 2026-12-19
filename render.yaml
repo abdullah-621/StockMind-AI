@@ -1,0 +1,58 @@
+# IMPORTANT: StockMind's live app already runs on an existing Render service.
+# Do NOT apply this file as a Blueprint to recreate the app service, and do
+# not delete/recreate that service: the live link must stay
+# https://stockmind-ai-ynrn.onrender.com/
+# Use this file as a settings reference for the existing service. The ML
+# service below is optional and is the only new service to create manually.
+services:
+  - type: web
+    name: stockmind-ai
+    runtime: node
+    plan: free
+    buildCommand: curl -fsSL https://bun.sh/install | bash && export PATH="$HOME/.bun/bin:$PATH" && bun install --frozen-lockfile && bun run build
+    startCommand: node .output/server/index.mjs
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: VITE_SUPABASE_URL
+        sync: false
+      - key: VITE_SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        sync: false
+      - key: ML_SERVICE_URL
+        sync: false
+      - key: ML_SERVICE_TIMEOUT_MS
+        value: "3000"
+      - key: LOVABLE_CRON_SECRET
+        sync: false
+      # Keep this only while synthetic v2 is the loaded dataset. Remove it
+      # (or set a real current date) before relying on real factory data.
+      - key: REFERENCE_DATE_ISO
+        value: "2025-12-31"
+
+  # ML service (optional; app falls back to precomputed predictions without it).
+  # Create this manually as a separate Render web service from ml-service/,
+  # wait for /health, then set ML_SERVICE_URL on the existing app service.
+  - type: web
+    name: stockmind-ml
+    runtime: python
+    plan: free
+    rootDir: ml-service
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+
+# Cron: there is intentionally no Render Cron HTTP job here. Alert sync runs
+# as the signed-in caller through sm_sync_alerts; a public cron endpoint must
+# not bypass RLS with a service-role client. Optional database housekeeping
+# is prepared in scripts/cron-jobs.sql for manual Supabase pg_cron enablement.

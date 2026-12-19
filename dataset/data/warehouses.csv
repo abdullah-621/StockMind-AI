@@ -1,0 +1,5 @@
+warehouse_id,name,location,capacity_units,source
+WH-01,Central Fabric Store,Gazipur,250000,synthetic
+WH-02,Knitwear Unit Store,Narayanganj,180000,synthetic
+WH-03,Woven Unit Store,Ashulia,160000,synthetic
+WH-04,Trims & Accessories Store,Dhaka EPZ,400000,synthetic

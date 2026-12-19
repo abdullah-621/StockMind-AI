@@ -1,0 +1,9 @@
+supplier_id,name,country,lead_time_days,reliability_score,source
+SUP-01,Dhaka Textile Mills,BD,27,0.802,synthetic
+SUP-02,Padma Yarn Ltd,BD,30,0.835,synthetic
+SUP-03,Bengal Fabrics Co,BD,14,0.808,synthetic
+SUP-04,Delta Trims BD,BD,10,0.915,synthetic
+SUP-05,Surma DyeChem,BD,35,0.889,synthetic
+SUP-06,Meghna Knit Composite,BD,25,0.864,synthetic
+SUP-07,Jamuna Weaving Ltd,BD,7,0.799,synthetic
+SUP-08,Karatoa Accessories,BD,14,0.881,synthetic

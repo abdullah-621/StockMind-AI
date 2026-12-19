@@ -1,0 +1,96 @@
+{
+  "source": "code-archive: stockmind-ai-postgresql-performance-optimized.zip (Express + node-postgres + JWT + Gemini, React/Vite SPA)",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "src/pages, src/components, src/engine, server.ts",
+      "outcome": "migrate",
+      "status": "done",
+      "next_action": "none"
+    },
+    {
+      "capability": "schema",
+      "source": "server/db/migrations/001_initial_schema.sql (21 tables)",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "records",
+      "source": "server/seed.ts synthetic dataset (no production export attached)",
+      "outcome": "migrate",
+      "status": "done",
+      "next_action": "Synthetic seed loaded (26 SKUs, 364 snapshots, 190 movements). Real records pending CSV/JSON export from Neon"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "users table (bcrypt hashes, JWT)",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Replace with Cloud email/password; link team members by verified email; request users export (id, email, name, role, department)"
+    },
+    {
+      "capability": "authorization",
+      "source": "requireRoles in server.ts (5 roles)",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "Anon reads return [] and anon writes are denied; role checks live in sm_* functions"
+    },
+    {
+      "capability": "ai_copilot",
+      "source": "server/copilot.ts Google Gemini (GEMINI_API_KEY, GEMINI_MODEL)",
+      "outcome": "preserve",
+      "status": "blocked",
+      "next_action": "Waiting on GEMINI_API_KEY (user declined the secret prompt) or a decision to use the built-in Lovable AI gateway"
+    },
+    {
+      "capability": "file_import_export",
+      "source": "xlsx client-side CSV/Excel export and import",
+      "outcome": "preserve",
+      "status": "done",
+      "next_action": "none"
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "none detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "/api/health (public), all other /api routes require auth",
+      "outcome": "preserve",
+      "status": "done",
+      "next_action": "/api/health public; all other paths verified 401 without a session"
+    },
+    {
+      "capability": "webhooks_callbacks_schedules",
+      "source": "none detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "secrets",
+      "source": "JWT_SECRET, DATABASE_URL, PG*, GEMINI_API_KEY, GEMINI_MODEL, REFERENCE_DATE_ISO",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "GEMINI_API_KEY not provided"
+    },
+    {
+      "capability": "cutover",
+      "source": "Render deployment stockmind-ai-ynrn.onrender.com, Neon DB",
+      "outcome": "pending",
+      "status": "pending",
+      "next_action": "User publishes Lovable app and retires Render/Neon after data import"
+    },
+    {
+      "capability": "verification",
+      "source": "-",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Build, typecheck, engine tests, sign-in page and anon security verified. Signed-in dashboard flow pending the user activating abdullah.masum.cse@gmail.com"
+    }
+  ]
+}

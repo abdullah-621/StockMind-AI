@@ -1,0 +1,6 @@
+-- One-time cleanup for Lovable live DB leftovers (run as admin in Supabase SQL editor).
+-- 1) Test transfer TRF-LIVE-CHECK: safest is Settings -> Restore sample data
+--    (sm_reset_dataset) which restores exact synthetic v2 baseline.
+-- 2) Temporary admin: remove team entry (adjust table/column names if needed):
+-- delete from team_members where name = 'Agent Import (temporary)';
+-- Verify afterwards: inventory value 2278613.34, balances 724, movements 6593.

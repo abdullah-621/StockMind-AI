@@ -1,0 +1,908 @@
+{
+  "model_version": "stockmind-ml-v1.0",
+  "data_source": "synthetic v2",
+  "as_of": "2025-12",
+  "forecast_for": "2026-01",
+  "predictions": [
+    {
+      "material_id": "MAT-0001",
+      "sku": "SM-KNIT-0001",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.365
+    },
+    {
+      "material_id": "MAT-0002",
+      "sku": "SM-KNIT-0002",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.299
+    },
+    {
+      "material_id": "MAT-0003",
+      "sku": "SM-KNIT-0003",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3317
+    },
+    {
+      "material_id": "MAT-0004",
+      "sku": "SM-KNIT-0004",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4028
+    },
+    {
+      "material_id": "MAT-0005",
+      "sku": "SM-KNIT-0005",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4681
+    },
+    {
+      "material_id": "MAT-0006",
+      "sku": "SM-KNIT-0006",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0672
+    },
+    {
+      "material_id": "MAT-0007",
+      "sku": "SM-KNIT-0007",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4015
+    },
+    {
+      "material_id": "MAT-0008",
+      "sku": "SM-KNIT-0008",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.203
+    },
+    {
+      "material_id": "MAT-0009",
+      "sku": "SM-KNIT-0009",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0758
+    },
+    {
+      "material_id": "MAT-0010",
+      "sku": "SM-KNIT-0010",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.2259
+    },
+    {
+      "material_id": "MAT-0011",
+      "sku": "SM-KNIT-0011",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3401
+    },
+    {
+      "material_id": "MAT-0012",
+      "sku": "SM-KNIT-0012",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.2214
+    },
+    {
+      "material_id": "MAT-0013",
+      "sku": "SM-KNIT-0013",
+      "ml_forecast_next_month_qty": 699.99,
+      "ml_dead_stock_prob_90d": 0.4742
+    },
+    {
+      "material_id": "MAT-0014",
+      "sku": "SM-KNIT-0014",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3105
+    },
+    {
+      "material_id": "MAT-0015",
+      "sku": "SM-KNIT-0015",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3972
+    },
+    {
+      "material_id": "MAT-0016",
+      "sku": "SM-KNIT-0016",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1594
+    },
+    {
+      "material_id": "MAT-0017",
+      "sku": "SM-KNIT-0017",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3077
+    },
+    {
+      "material_id": "MAT-0018",
+      "sku": "SM-KNIT-0018",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4807
+    },
+    {
+      "material_id": "MAT-0019",
+      "sku": "SM-KNIT-0019",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1188
+    },
+    {
+      "material_id": "MAT-0020",
+      "sku": "SM-KNIT-0020",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1371
+    },
+    {
+      "material_id": "MAT-0021",
+      "sku": "SM-KNIT-0021",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3001
+    },
+    {
+      "material_id": "MAT-0022",
+      "sku": "SM-KNIT-0022",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1101
+    },
+    {
+      "material_id": "MAT-0023",
+      "sku": "SM-KNIT-0023",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.2267
+    },
+    {
+      "material_id": "MAT-0024",
+      "sku": "SM-KNIT-0024",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4141
+    },
+    {
+      "material_id": "MAT-0025",
+      "sku": "SM-KNIT-0025",
+      "ml_forecast_next_month_qty": 699.99,
+      "ml_dead_stock_prob_90d": 0.4602
+    },
+    {
+      "material_id": "MAT-0026",
+      "sku": "SM-KNIT-0026",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3756
+    },
+    {
+      "material_id": "MAT-0027",
+      "sku": "SM-KNIT-0027",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.2666
+    },
+    {
+      "material_id": "MAT-0028",
+      "sku": "SM-KNIT-0028",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7523
+    },
+    {
+      "material_id": "MAT-0029",
+      "sku": "SM-KNIT-0029",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4427
+    },
+    {
+      "material_id": "MAT-0030",
+      "sku": "SM-KNIT-0030",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4292
+    },
+    {
+      "material_id": "MAT-0031",
+      "sku": "SM-KNIT-0031",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5869
+    },
+    {
+      "material_id": "MAT-0032",
+      "sku": "SM-KNIT-0032",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6475
+    },
+    {
+      "material_id": "MAT-0033",
+      "sku": "SM-KNIT-0033",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7545
+    },
+    {
+      "material_id": "MAT-0034",
+      "sku": "SM-KNIT-0034",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7352
+    },
+    {
+      "material_id": "MAT-0035",
+      "sku": "SM-KNIT-0035",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5158
+    },
+    {
+      "material_id": "MAT-0036",
+      "sku": "SM-KNIT-0036",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6809
+    },
+    {
+      "material_id": "MAT-0037",
+      "sku": "SM-KNIT-0037",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.2506
+    },
+    {
+      "material_id": "MAT-0038",
+      "sku": "SM-KNIT-0038",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4529
+    },
+    {
+      "material_id": "MAT-0039",
+      "sku": "SM-KNIT-0039",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6474
+    },
+    {
+      "material_id": "MAT-0040",
+      "sku": "SM-KNIT-0040",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3055
+    },
+    {
+      "material_id": "MAT-0041",
+      "sku": "SM-KNIT-0041",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.29
+    },
+    {
+      "material_id": "MAT-0042",
+      "sku": "SM-KNIT-0042",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.2831
+    },
+    {
+      "material_id": "MAT-0043",
+      "sku": "SM-KNIT-0043",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.748
+    },
+    {
+      "material_id": "MAT-0044",
+      "sku": "SM-KNIT-0044",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.645
+    },
+    {
+      "material_id": "MAT-0045",
+      "sku": "SM-KNIT-0045",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6564
+    },
+    {
+      "material_id": "MAT-0046",
+      "sku": "SM-KNIT-0046",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3314
+    },
+    {
+      "material_id": "MAT-0047",
+      "sku": "SM-KNIT-0047",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6915
+    },
+    {
+      "material_id": "MAT-0048",
+      "sku": "SM-KNIT-0048",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.746
+    },
+    {
+      "material_id": "MAT-0049",
+      "sku": "SM-KNIT-0049",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5085
+    },
+    {
+      "material_id": "MAT-0050",
+      "sku": "SM-KNIT-0050",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3639
+    },
+    {
+      "material_id": "MAT-0051",
+      "sku": "SM-KNIT-0051",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6486
+    },
+    {
+      "material_id": "MAT-0052",
+      "sku": "SM-KNIT-0052",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7643
+    },
+    {
+      "material_id": "MAT-0053",
+      "sku": "SM-KNIT-0053",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7927
+    },
+    {
+      "material_id": "MAT-0054",
+      "sku": "SM-KNIT-0054",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7952
+    },
+    {
+      "material_id": "MAT-0055",
+      "sku": "SM-KNIT-0055",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6879
+    },
+    {
+      "material_id": "MAT-0056",
+      "sku": "SM-KNIT-0056",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1881
+    },
+    {
+      "material_id": "MAT-0057",
+      "sku": "SM-KNIT-0057",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5283
+    },
+    {
+      "material_id": "MAT-0058",
+      "sku": "SM-KNIT-0058",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5669
+    },
+    {
+      "material_id": "MAT-0059",
+      "sku": "SM-KNIT-0059",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4233
+    },
+    {
+      "material_id": "MAT-0060",
+      "sku": "SM-KNIT-0060",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4157
+    },
+    {
+      "material_id": "MAT-0061",
+      "sku": "SM-WOVE-0061",
+      "ml_forecast_next_month_qty": 1795.76,
+      "ml_dead_stock_prob_90d": 0.4676
+    },
+    {
+      "material_id": "MAT-0062",
+      "sku": "SM-WOVE-0062",
+      "ml_forecast_next_month_qty": 591.8,
+      "ml_dead_stock_prob_90d": 0.5458
+    },
+    {
+      "material_id": "MAT-0063",
+      "sku": "SM-WOVE-0063",
+      "ml_forecast_next_month_qty": 186.52,
+      "ml_dead_stock_prob_90d": 0.1025
+    },
+    {
+      "material_id": "MAT-0064",
+      "sku": "SM-WOVE-0064",
+      "ml_forecast_next_month_qty": 695.07,
+      "ml_dead_stock_prob_90d": 0.0728
+    },
+    {
+      "material_id": "MAT-0065",
+      "sku": "SM-WOVE-0065",
+      "ml_forecast_next_month_qty": 1330.07,
+      "ml_dead_stock_prob_90d": 0.3718
+    },
+    {
+      "material_id": "MAT-0066",
+      "sku": "SM-WOVE-0066",
+      "ml_forecast_next_month_qty": 1894.53,
+      "ml_dead_stock_prob_90d": 0.0683
+    },
+    {
+      "material_id": "MAT-0067",
+      "sku": "SM-WOVE-0067",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0192
+    },
+    {
+      "material_id": "MAT-0068",
+      "sku": "SM-WOVE-0068",
+      "ml_forecast_next_month_qty": 572.9,
+      "ml_dead_stock_prob_90d": 0.2762
+    },
+    {
+      "material_id": "MAT-0069",
+      "sku": "SM-WOVE-0069",
+      "ml_forecast_next_month_qty": 598.18,
+      "ml_dead_stock_prob_90d": 0.0557
+    },
+    {
+      "material_id": "MAT-0070",
+      "sku": "SM-WOVE-0070",
+      "ml_forecast_next_month_qty": 695.43,
+      "ml_dead_stock_prob_90d": 0.3138
+    },
+    {
+      "material_id": "MAT-0071",
+      "sku": "SM-WOVE-0071",
+      "ml_forecast_next_month_qty": 695.43,
+      "ml_dead_stock_prob_90d": 0.0406
+    },
+    {
+      "material_id": "MAT-0072",
+      "sku": "SM-WOVE-0072",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0878
+    },
+    {
+      "material_id": "MAT-0073",
+      "sku": "SM-WOVE-0073",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6935
+    },
+    {
+      "material_id": "MAT-0074",
+      "sku": "SM-WOVE-0074",
+      "ml_forecast_next_month_qty": 628.22,
+      "ml_dead_stock_prob_90d": 0.06
+    },
+    {
+      "material_id": "MAT-0075",
+      "sku": "SM-WOVE-0075",
+      "ml_forecast_next_month_qty": 479.3,
+      "ml_dead_stock_prob_90d": 0.2435
+    },
+    {
+      "material_id": "MAT-0076",
+      "sku": "SM-WOVE-0076",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5089
+    },
+    {
+      "material_id": "MAT-0077",
+      "sku": "SM-WOVE-0077",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5829
+    },
+    {
+      "material_id": "MAT-0078",
+      "sku": "SM-WOVE-0078",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6875
+    },
+    {
+      "material_id": "MAT-0079",
+      "sku": "SM-WOVE-0079",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6658
+    },
+    {
+      "material_id": "MAT-0080",
+      "sku": "SM-WOVE-0080",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.8215
+    },
+    {
+      "material_id": "MAT-0081",
+      "sku": "SM-WOVE-0081",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1468
+    },
+    {
+      "material_id": "MAT-0082",
+      "sku": "SM-WOVE-0082",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5338
+    },
+    {
+      "material_id": "MAT-0083",
+      "sku": "SM-WOVE-0083",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6429
+    },
+    {
+      "material_id": "MAT-0084",
+      "sku": "SM-WOVE-0084",
+      "ml_forecast_next_month_qty": 1894.53,
+      "ml_dead_stock_prob_90d": 0.6004
+    },
+    {
+      "material_id": "MAT-0085",
+      "sku": "SM-WOVE-0085",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.615
+    },
+    {
+      "material_id": "MAT-0086",
+      "sku": "SM-WOVE-0086",
+      "ml_forecast_next_month_qty": 473.93,
+      "ml_dead_stock_prob_90d": 0.3859
+    },
+    {
+      "material_id": "MAT-0087",
+      "sku": "SM-WOVE-0087",
+      "ml_forecast_next_month_qty": 2171.24,
+      "ml_dead_stock_prob_90d": 0.4017
+    },
+    {
+      "material_id": "MAT-0088",
+      "sku": "SM-WOVE-0088",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7978
+    },
+    {
+      "material_id": "MAT-0089",
+      "sku": "SM-WOVE-0089",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5612
+    },
+    {
+      "material_id": "MAT-0090",
+      "sku": "SM-WOVE-0090",
+      "ml_forecast_next_month_qty": 328.37,
+      "ml_dead_stock_prob_90d": 0.6798
+    },
+    {
+      "material_id": "MAT-0091",
+      "sku": "SM-WOVE-0091",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7814
+    },
+    {
+      "material_id": "MAT-0092",
+      "sku": "SM-WOVE-0092",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1551
+    },
+    {
+      "material_id": "MAT-0093",
+      "sku": "SM-WOVE-0093",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6768
+    },
+    {
+      "material_id": "MAT-0094",
+      "sku": "SM-WOVE-0094",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.8401
+    },
+    {
+      "material_id": "MAT-0095",
+      "sku": "SM-WOVE-0095",
+      "ml_forecast_next_month_qty": 1495.58,
+      "ml_dead_stock_prob_90d": 0.8057
+    },
+    {
+      "material_id": "MAT-0096",
+      "sku": "SM-YARN-0096",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0294
+    },
+    {
+      "material_id": "MAT-0097",
+      "sku": "SM-YARN-0097",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0741
+    },
+    {
+      "material_id": "MAT-0098",
+      "sku": "SM-YARN-0098",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.019
+    },
+    {
+      "material_id": "MAT-0099",
+      "sku": "SM-YARN-0099",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0162
+    },
+    {
+      "material_id": "MAT-0100",
+      "sku": "SM-YARN-0100",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0321
+    },
+    {
+      "material_id": "MAT-0101",
+      "sku": "SM-YARN-0101",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0376
+    },
+    {
+      "material_id": "MAT-0102",
+      "sku": "SM-YARN-0102",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0309
+    },
+    {
+      "material_id": "MAT-0103",
+      "sku": "SM-YARN-0103",
+      "ml_forecast_next_month_qty": 0.0,
+      "ml_dead_stock_prob_90d": 0.0167
+    },
+    {
+      "material_id": "MAT-0104",
+      "sku": "SM-YARN-0104",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1939
+    },
+    {
+      "material_id": "MAT-0105",
+      "sku": "SM-YARN-0105",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0276
+    },
+    {
+      "material_id": "MAT-0106",
+      "sku": "SM-YARN-0106",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0599
+    },
+    {
+      "material_id": "MAT-0107",
+      "sku": "SM-YARN-0107",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1344
+    },
+    {
+      "material_id": "MAT-0108",
+      "sku": "SM-YARN-0108",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.4369
+    },
+    {
+      "material_id": "MAT-0109",
+      "sku": "SM-YARN-0109",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3722
+    },
+    {
+      "material_id": "MAT-0110",
+      "sku": "SM-YARN-0110",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0724
+    },
+    {
+      "material_id": "MAT-0111",
+      "sku": "SM-YARN-0111",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3101
+    },
+    {
+      "material_id": "MAT-0112",
+      "sku": "SM-YARN-0112",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1281
+    },
+    {
+      "material_id": "MAT-0113",
+      "sku": "SM-YARN-0113",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.1968
+    },
+    {
+      "material_id": "MAT-0114",
+      "sku": "SM-YARN-0114",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6492
+    },
+    {
+      "material_id": "MAT-0115",
+      "sku": "SM-YARN-0115",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5209
+    },
+    {
+      "material_id": "MAT-0116",
+      "sku": "SM-YARN-0116",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.728
+    },
+    {
+      "material_id": "MAT-0117",
+      "sku": "SM-YARN-0117",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7191
+    },
+    {
+      "material_id": "MAT-0118",
+      "sku": "SM-YARN-0118",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.5889
+    },
+    {
+      "material_id": "MAT-0119",
+      "sku": "SM-YARN-0119",
+      "ml_forecast_next_month_qty": 357.34,
+      "ml_dead_stock_prob_90d": 0.5612
+    },
+    {
+      "material_id": "MAT-0120",
+      "sku": "SM-YARN-0120",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3514
+    },
+    {
+      "material_id": "MAT-0121",
+      "sku": "SM-TRIM-0121",
+      "ml_forecast_next_month_qty": 59.85,
+      "ml_dead_stock_prob_90d": 0.0047
+    },
+    {
+      "material_id": "MAT-0122",
+      "sku": "SM-TRIM-0122",
+      "ml_forecast_next_month_qty": 3086.54,
+      "ml_dead_stock_prob_90d": 0.023
+    },
+    {
+      "material_id": "MAT-0123",
+      "sku": "SM-TRIM-0123",
+      "ml_forecast_next_month_qty": 5529.53,
+      "ml_dead_stock_prob_90d": 0.0084
+    },
+    {
+      "material_id": "MAT-0124",
+      "sku": "SM-TRIM-0124",
+      "ml_forecast_next_month_qty": 6844.56,
+      "ml_dead_stock_prob_90d": 0.0043
+    },
+    {
+      "material_id": "MAT-0125",
+      "sku": "SM-TRIM-0125",
+      "ml_forecast_next_month_qty": 13125.87,
+      "ml_dead_stock_prob_90d": 0.0098
+    },
+    {
+      "material_id": "MAT-0126",
+      "sku": "SM-TRIM-0126",
+      "ml_forecast_next_month_qty": 6692.34,
+      "ml_dead_stock_prob_90d": 0.053
+    },
+    {
+      "material_id": "MAT-0127",
+      "sku": "SM-TRIM-0127",
+      "ml_forecast_next_month_qty": 0.0,
+      "ml_dead_stock_prob_90d": 0.0406
+    },
+    {
+      "material_id": "MAT-0128",
+      "sku": "SM-TRIM-0128",
+      "ml_forecast_next_month_qty": 7404.68,
+      "ml_dead_stock_prob_90d": 0.0014
+    },
+    {
+      "material_id": "MAT-0129",
+      "sku": "SM-TRIM-0129",
+      "ml_forecast_next_month_qty": 3693.51,
+      "ml_dead_stock_prob_90d": 0.0187
+    },
+    {
+      "material_id": "MAT-0130",
+      "sku": "SM-TRIM-0130",
+      "ml_forecast_next_month_qty": 755.03,
+      "ml_dead_stock_prob_90d": 0.0388
+    },
+    {
+      "material_id": "MAT-0131",
+      "sku": "SM-TRIM-0131",
+      "ml_forecast_next_month_qty": 2244.9,
+      "ml_dead_stock_prob_90d": 0.0782
+    },
+    {
+      "material_id": "MAT-0132",
+      "sku": "SM-TRIM-0132",
+      "ml_forecast_next_month_qty": 1848.48,
+      "ml_dead_stock_prob_90d": 0.197
+    },
+    {
+      "material_id": "MAT-0133",
+      "sku": "SM-TRIM-0133",
+      "ml_forecast_next_month_qty": 977.1,
+      "ml_dead_stock_prob_90d": 0.3554
+    },
+    {
+      "material_id": "MAT-0134",
+      "sku": "SM-TRIM-0134",
+      "ml_forecast_next_month_qty": 1986.53,
+      "ml_dead_stock_prob_90d": 0.2927
+    },
+    {
+      "material_id": "MAT-0135",
+      "sku": "SM-TRIM-0135",
+      "ml_forecast_next_month_qty": 6657.36,
+      "ml_dead_stock_prob_90d": 0.5349
+    },
+    {
+      "material_id": "MAT-0136",
+      "sku": "SM-TRIM-0136",
+      "ml_forecast_next_month_qty": 2197.88,
+      "ml_dead_stock_prob_90d": 0.0312
+    },
+    {
+      "material_id": "MAT-0137",
+      "sku": "SM-TRIM-0137",
+      "ml_forecast_next_month_qty": 2101.82,
+      "ml_dead_stock_prob_90d": 0.2468
+    },
+    {
+      "material_id": "MAT-0138",
+      "sku": "SM-TRIM-0138",
+      "ml_forecast_next_month_qty": 0.0,
+      "ml_dead_stock_prob_90d": 0.0362
+    },
+    {
+      "material_id": "MAT-0139",
+      "sku": "SM-TRIM-0139",
+      "ml_forecast_next_month_qty": 0.0,
+      "ml_dead_stock_prob_90d": 0.1231
+    },
+    {
+      "material_id": "MAT-0140",
+      "sku": "SM-TRIM-0140",
+      "ml_forecast_next_month_qty": 755.03,
+      "ml_dead_stock_prob_90d": 0.2804
+    },
+    {
+      "material_id": "MAT-0141",
+      "sku": "SM-DYEI-0141",
+      "ml_forecast_next_month_qty": 0.0,
+      "ml_dead_stock_prob_90d": 0.0243
+    },
+    {
+      "material_id": "MAT-0142",
+      "sku": "SM-DYEI-0142",
+      "ml_forecast_next_month_qty": 0.0,
+      "ml_dead_stock_prob_90d": 0.032
+    },
+    {
+      "material_id": "MAT-0143",
+      "sku": "SM-DYEI-0143",
+      "ml_forecast_next_month_qty": 0.0,
+      "ml_dead_stock_prob_90d": 0.0275
+    },
+    {
+      "material_id": "MAT-0144",
+      "sku": "SM-DYEI-0144",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.0124
+    },
+    {
+      "material_id": "MAT-0145",
+      "sku": "SM-DYEI-0145",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6536
+    },
+    {
+      "material_id": "MAT-0146",
+      "sku": "SM-DYEI-0146",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.3615
+    },
+    {
+      "material_id": "MAT-0147",
+      "sku": "SM-DYEI-0147",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.244
+    },
+    {
+      "material_id": "MAT-0148",
+      "sku": "SM-DYEI-0148",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6365
+    },
+    {
+      "material_id": "MAT-0149",
+      "sku": "SM-DYEI-0149",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.6271
+    },
+    {
+      "material_id": "MAT-0150",
+      "sku": "SM-DYEI-0150",
+      "ml_forecast_next_month_qty": 262.58,
+      "ml_dead_stock_prob_90d": 0.7614
+    }
+  ]
+}

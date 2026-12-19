@@ -1,0 +1,70 @@
+{
+  "model_version": "stockmind-ml-v1.0",
+  "trained_at": "2026-12-17",
+  "data_source": "synthetic v2 only (seed 42, 150 materials, 24 months); NOT factory performance",
+  "forecast": {
+    "model": "HistGradientBoostingRegressor",
+    "features": [
+      "lag1",
+      "lag2",
+      "lag3",
+      "lag12",
+      "mean3",
+      "mean6",
+      "mean_all",
+      "std_all",
+      "active_share",
+      "month_num",
+      "open_bom_demand",
+      "cat_dyeing_auxiliary",
+      "cat_knitted_fabric",
+      "cat_trims",
+      "cat_woven_fabric",
+      "cat_yarn"
+    ],
+    "validation": {
+      "MAE": 2608.88,
+      "RMSE": 7663.23,
+      "WAPE_pct": 65.4,
+      "n_predictions": 1350,
+      "protocol": "walk-forward, predict months 16-24 from past only"
+    }
+  },
+  "dead_stock_90d": {
+    "model": "HistGradientBoostingClassifier (uncalibrated; calibration rejected on validation)",
+    "features": [
+      "cons_last1",
+      "cons_last3",
+      "cons_last6",
+      "cons_mean",
+      "cons_std",
+      "active_share",
+      "months_since_consumption",
+      "trend_3v6",
+      "closing_qty",
+      "months_of_supply",
+      "open_bom_demand",
+      "month_num",
+      "cat_dyeing_auxiliary",
+      "cat_knitted_fabric",
+      "cat_trims",
+      "cat_woven_fabric",
+      "cat_yarn"
+    ],
+    "validation": {
+      "precision": 0.5792,
+      "recall": 0.6544,
+      "f1": 0.6145,
+      "roc_auc": 0.8065,
+      "brier": 0.1644,
+      "train_n": 1800,
+      "test_n": 1350,
+      "protocol": "train 2024, test 2025 label-complete; sigmoid calibration tried and rejected (worse AUC/F1)"
+    }
+  },
+  "limitations": [
+    "Trained on synthetic data; recalibrate/retrain on real factory history before financial decisions.",
+    "Forecast precomputed values assume zero known open-BOM for 2026-01; live service accepts open_bom_demand.",
+    "Dead-stock probability is a risk signal, not proof stock is dead; human approval required."
+  ]
+}
