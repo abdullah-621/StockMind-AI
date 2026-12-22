@@ -13,8 +13,13 @@ https://stockmind-ai-ynrn.onrender.com/ remains the same.
   model card, Dockerfile, requirements and tests.
 - `render.yaml` documents the optional `stockmind-ml` service settings and
   warns not to recreate the existing app service from a Blueprint.
-- The app falls back to precomputed synthetic-v2 predictions when
-  `ML_SERVICE_URL` is unset or the service is unavailable.
+- When `ML_SERVICE_URL` is set, healthy and version-matched, analytics call
+  the ML service live (`POST /predict/batch`, falling back to per-material
+  `/predict/forecast` + `/predict/dead-stock` on older ML deploys) with
+  features built from monthly consumption, closing qty and open BOM demand.
+  Results are labelled `live ML` in the dashboard; any failure falls back
+  per material to precomputed synthetic-v2 predictions, labelled
+  `precomputed`. Live results are cached in-memory for 5 minutes.
 - Admin-only `GET /api/settings/ml-status` reports whether the ML service is
   configured, healthy, and serving the expected model version.
 - `ML_SERVICE_TIMEOUT_MS` bounds live ML calls. `ML_SERVICE_URL` must be
@@ -34,7 +39,8 @@ https://stockmind-ai-ynrn.onrender.com/ remains the same.
 
 **Not done / caution**
 
-- The ML service is not deployed by this package.
+- Redeploy the ML service from this package to get `/predict/batch`;
+  without it the app still works via per-material calls.
 - The current ML service does not validate a shared token. The app can send
   `ML_SERVICE_TOKEN`, but do not treat that as protection until the ML
   service validates it. Before real factory data is used with a public ML

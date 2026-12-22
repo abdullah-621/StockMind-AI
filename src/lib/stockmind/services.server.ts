@@ -1,7 +1,10 @@
 // Loads inputs from Cloud as the signed-in caller and runs the pure engines.
 import { assessInventoryRisk } from "@/stockmind/engine/riskEngine";
 import { runDemandForecast } from "@/stockmind/engine/forecastEngine";
-import { calculateReorderRecommendation, type ReorderSimulationParams } from "@/stockmind/engine/reorderEngine";
+import {
+  calculateReorderRecommendation,
+  type ReorderSimulationParams,
+} from "@/stockmind/engine/reorderEngine";
 import { matchMaterials } from "@/stockmind/engine/compatibilityEngine";
 import {
   computeTrueExcess,
@@ -9,7 +12,7 @@ import {
   type OpenBomNeed,
   type WarehouseShortageNeed,
 } from "@/stockmind/engine/recoveryEngine";
-import { getMlPredictions, ML_LABEL } from "./ml.server";
+import { getMlPredictionsForMaterials, ML_LABEL } from "./ml.server";
 import type {
   ExcessBreakdown,
   ForecastModelName,
@@ -47,7 +50,11 @@ function consumptions(map: Map<number, { actualQty: number | null }[]>, id: numb
   return (map.get(id) ?? []).map((s) => Number(s.actualQty ?? 0));
 }
 
-export async function computeInventoryAnalytics(db: Db, filters: Scope = {}, sim?: ReorderSimulationParams) {
+export async function computeInventoryAnalytics(
+  db: Db,
+  filters: Scope = {},
+  sim?: ReorderSimulationParams,
+) {
   // With a warehouse filter the history is that warehouse's own, matching the quantities shown for it.
   const [materials, history, bomMap, poMap, ref] = await Promise.all([
     getAllMaterials(db, filters),
@@ -57,10 +64,30 @@ export async function computeInventoryAnalytics(db: Db, filters: Scope = {}, sim
     referenceDateIso(db),
   ]);
   if (materials.length === 0) {
-    return { materials, risks: [] as RiskAssessmentResult[], reorders: [] as ReorderRecommendationResult[], avgMonthly: new Map<number, number>(), bomMap: new Map<number, number>(), history: [] as HistoryRow[] };
+    return {
+      materials,
+      risks: [] as RiskAssessmentResult[],
+      reorders: [] as ReorderRecommendationResult[],
+      avgMonthly: new Map<number, number>(),
+      bomMap: new Map<number, number>(),
+      history: [] as HistoryRow[],
+    };
   }
-  const snapshotMap = historyToDemandMap(history, materials.map((m) => m.id));
-  const mlMap = await getMlPredictions(materials.map((m) => m.sku));
+  const snapshotMap = historyToDemandMap(
+    history,
+    materials.map((m) => m.id),
+  );
+  const refMonth = Number(ref.slice(5, 7));
+  const mlMap = await getMlPredictionsForMaterials(
+    materials.map((mat) => ({
+      sku: mat.sku,
+      categoryName: mat.categoryName,
+      monthlyConsumptions: consumptions(snapshotMap, mat.id),
+      closingQty: mat.availableQty + mat.reservedQty,
+      openBomDemand: bomMap.get(mat.id) ?? 0,
+      monthNum: Number.isFinite(refMonth) ? (refMonth - 1 + 12) % 12 : 0,
+    })),
+  );
   const avgMonthly = new Map<number, number>();
   const risks = materials.map((mat) => {
     const r = assessInventoryRisk({
@@ -71,11 +98,23 @@ export async function computeInventoryAnalytics(db: Db, filters: Scope = {}, sim
     });
     avgMonthly.set(mat.id, r.avgMonthlyDemand);
     const ml = mlMap.get(mat.sku);
-    if (ml) { r.mlDeadStockProb90d = ml.mlDeadStockProb90d; r.mlForecastNextMonthQty = ml.mlForecastNextMonthQty; r.mlModelVersion = ML_LABEL; }
+    if (ml) {
+      r.mlDeadStockProb90d = ml.mlDeadStockProb90d;
+      r.mlForecastNextMonthQty = ml.mlForecastNextMonthQty;
+      r.mlModelVersion = ML_LABEL;
+      r.mlPredictionSource = ml.source;
+    }
     return r;
   });
   const reorders = materials.map((mat) =>
-    calculateReorderRecommendation(mat, consumptions(snapshotMap, mat.id), poMap.get(mat.id) ?? 0, bomMap.get(mat.id) ?? 0, ref, sim),
+    calculateReorderRecommendation(
+      mat,
+      consumptions(snapshotMap, mat.id),
+      poMap.get(mat.id) ?? 0,
+      bomMap.get(mat.id) ?? 0,
+      ref,
+      sim,
+    ),
   );
   return { materials, risks, reorders, avgMonthly, bomMap, history };
 }
@@ -84,11 +123,20 @@ export async function computeAllRiskAssessments(db: Db, filters: Scope = {}) {
   return (await computeInventoryAnalytics(db, filters)).risks;
 }
 
-export async function computeReorderRecommendations(db: Db, filters: Scope = {}, sim?: ReorderSimulationParams) {
+export async function computeReorderRecommendations(
+  db: Db,
+  filters: Scope = {},
+  sim?: ReorderSimulationParams,
+) {
   return (await computeInventoryAnalytics(db, filters, sim)).reorders;
 }
 
-export async function computeMaterialForecast(db: Db, materialId: number, horizonMonths: number, preferredModel?: ForecastModelName) {
+export async function computeMaterialForecast(
+  db: Db,
+  materialId: number,
+  horizonMonths: number,
+  preferredModel?: ForecastModelName,
+) {
   const mat = await getMaterialById(db, materialId);
   if (!mat) return null;
   const [history, bomMap, bomByMonth] = await Promise.all([
@@ -96,10 +144,22 @@ export async function computeMaterialForecast(db: Db, materialId: number, horizo
     getBomCommitmentsMap(db),
     getOpenBomDemandByMonth(db, materialId),
   ]);
-  return runDemandForecast(mat, history, horizonMonths, preferredModel, bomMap.get(materialId) ?? 0, Object.fromEntries(bomByMonth));
+  return runDemandForecast(
+    mat,
+    history,
+    horizonMonths,
+    preferredModel,
+    bomMap.get(materialId) ?? 0,
+    Object.fromEntries(bomByMonth),
+  );
 }
 
-const SURPLUS_CATEGORIES = ["Potential Dead Stock", "Critical Overstock", "Excess Stock", "Slow-Moving Stock"];
+const SURPLUS_CATEGORIES = [
+  "Potential Dead Stock",
+  "Critical Overstock",
+  "Excess Stock",
+  "Slow-Moving Stock",
+];
 
 export async function computeCompatibilityMatches(db: Db, query: MaterialSpecQuery) {
   const [{ materials, risks }, restrictions, qcMap] = await Promise.all([
@@ -108,7 +168,9 @@ export async function computeCompatibilityMatches(db: Db, query: MaterialSpecQue
     getQcStatusMap(db),
   ]);
   // A search that starts from a known material inherits its recorded shrinkage and colour fastness.
-  const target = query.targetMaterialId ? materials.find((m) => m.id === query.targetMaterialId) : undefined;
+  const target = query.targetMaterialId
+    ? materials.find((m) => m.id === query.targetMaterialId)
+    : undefined;
   if (target) {
     query = {
       ...query,
@@ -124,15 +186,27 @@ export async function computeCompatibilityMatches(db: Db, query: MaterialSpecQue
     return {
       ...c,
       stockRiskCategory: cat,
-      stockRiskNote: surplus ? `This candidate is itself ${cat}: using it also reduces idle stock, but check lot age and condition.` : null,
-      qcStatus: query.targetMaterialId ? (qcMap.get(`${query.targetMaterialId}:${c.materialId}`) ?? null) : null,
+      stockRiskNote: surplus
+        ? `This candidate is itself ${cat}: using it also reduces idle stock, but check lot age and condition.`
+        : null,
+      qcStatus: query.targetMaterialId
+        ? (qcMap.get(`${query.targetMaterialId}:${c.materialId}`) ?? null)
+        : null,
     };
   });
   return { ...result, candidates };
 }
 
-export async function computeExcessForMaterial(db: Db, mat: MaterialRecord, assumptions: Record<string, number>): Promise<ExcessBreakdown> {
-  const [history, bomMap, queued] = await Promise.all([getMaterialSnapshots(db, mat.id), getBomCommitmentsMap(db), getQueuedRecoveryMap(db)]);
+export async function computeExcessForMaterial(
+  db: Db,
+  mat: MaterialRecord,
+  assumptions: Record<string, number>,
+): Promise<ExcessBreakdown> {
+  const [history, bomMap, queued] = await Promise.all([
+    getMaterialSnapshots(db, mat.id),
+    getBomCommitmentsMap(db),
+    getQueuedRecoveryMap(db),
+  ]);
   const vals = history.map((h) => Number(h.actualQty ?? 0));
   const avg = vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : 0;
   return computeTrueExcess({
@@ -145,7 +219,14 @@ export async function computeExcessForMaterial(db: Db, mat: MaterialRecord, assu
 }
 
 export async function computeRecoveryEvaluationForMaterial(db: Db, materialId: number) {
-  const [{ materials, reorders, avgMonthly, bomMap }, bomRows, assumptions, queued, restrictions, buyers] = await Promise.all([
+  const [
+    { materials, reorders, avgMonthly, bomMap },
+    bomRows,
+    assumptions,
+    queued,
+    restrictions,
+    buyers,
+  ] = await Promise.all([
     computeInventoryAnalytics(db),
     getOpenBomRows(db),
     getRecoveryAssumptions(db),
@@ -208,10 +289,14 @@ export interface LiveAlert {
   materialId: number;
 }
 
-const usd = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const usd = (n: number) =>
+  `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
 /** Alerts are derived from the same risk and reorder results every other screen shows. */
-export function buildLiveAlerts(risks: RiskAssessmentResult[], reorders: ReorderRecommendationResult[]): LiveAlert[] {
+export function buildLiveAlerts(
+  risks: RiskAssessmentResult[],
+  reorders: ReorderRecommendationResult[],
+): LiveAlert[] {
   const alerts: LiveAlert[] = [];
   for (const r of reorders) {
     if (r.stockoutRiskLevel !== "Critical" && r.stockoutRiskLevel !== "High") continue;
@@ -227,7 +312,8 @@ export function buildLiveAlerts(risks: RiskAssessmentResult[], reorders: Reorder
     });
   }
   for (const r of risks) {
-    if (r.riskCategory !== "Potential Dead Stock" && r.riskCategory !== "Critical Overstock") continue;
+    if (r.riskCategory !== "Potential Dead Stock" && r.riskCategory !== "Critical Overstock")
+      continue;
     alerts.push({
       key: `risk:${r.materialId}`,
       severity: "warning",

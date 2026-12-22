@@ -43,3 +43,30 @@ def dead_stock(p: DeadStockIn):
     return {"dead_stock_prob_90d": round(float(DS["model"].predict_proba(x)[0, 1]), 4),
             "model_version": CARD["model_version"], "data_source": "synthetic v2",
             "note": "Risk signal only; human approval required before recovery decisions."}
+
+class BatchItem(BaseModel):
+    sku: str
+    forecast: ForecastIn
+    dead_stock: DeadStockIn
+class BatchIn(BaseModel):
+    items: list[BatchItem]
+
+@app.post("/predict/batch")
+def predict_batch(p: BatchIn):
+    """One call for portfolio analytics; per-item failures are skipped so the
+    app can fall back to precomputed values for those SKUs only."""
+    predictions = []
+    for item in p.items:
+        try:
+            f = forecast(item.forecast)
+            d = dead_stock(item.dead_stock)
+        except HTTPException:
+            continue
+        predictions.append({"sku": item.sku,
+                            "forecast_next_month_qty": f["forecast_next_month_qty"],
+                            "dead_stock_prob_90d": d["dead_stock_prob_90d"],
+                            "model_version": CARD["model_version"],
+                            "data_source": "synthetic v2"})
+    return {"predictions": predictions, "model_version": CARD["model_version"],
+            "data_source": "synthetic v2",
+            "note": "Risk signal only; human approval required before recovery decisions."}

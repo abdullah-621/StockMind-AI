@@ -1,30 +1,22 @@
 export type UserRole =
-  | 'Admin'
-  | 'Inventory Manager'
-  | 'Procurement Officer'
-  | 'Warehouse Manager'
-  | 'Production Planner';
+  | "Admin"
+  | "Inventory Manager"
+  | "Procurement Officer"
+  | "Warehouse Manager"
+  | "Production Planner";
 
 export type RiskCategory =
-  | 'Healthy Stock'
-  | 'Slow-Moving Stock'
-  | 'Excess Stock'
-  | 'Potential Dead Stock'
-  | 'Critical Overstock'
-  | 'At-Risk Inventory';
+  | "Healthy Stock"
+  | "Slow-Moving Stock"
+  | "Excess Stock"
+  | "Potential Dead Stock"
+  | "Critical Overstock"
+  | "At-Risk Inventory";
 
 export type RecoveryStrategyType =
-  | 'Reuse in Production'
-  | 'Inter-Warehouse Transfer'
-  | 'Resale / Liquidation'
-  | 'Recycling';
+  "Reuse in Production" | "Inter-Warehouse Transfer" | "Resale / Liquidation" | "Recycling";
 
-export type ApprovalStatus =
-  | 'Pending Review'
-  | 'Approved'
-  | 'Rejected'
-  | 'Modified'
-  | 'Executed';
+export type ApprovalStatus = "Pending Review" | "Approved" | "Rejected" | "Modified" | "Executed";
 
 export interface MaterialRecord {
   id: number;
@@ -39,8 +31,8 @@ export interface MaterialRecord {
   gsm: number;
   widthInches: number;
   construction: string;
-  qualityGrade: 'A' | 'B' | 'C';
-  uom: 'kg' | 'meters' | 'cones' | 'pcs';
+  qualityGrade: "A" | "B" | "C";
+  uom: "kg" | "meters" | "cones" | "pcs";
   availableQty: number;
   reservedQty: number;
   warehouseId: number;
@@ -69,7 +61,7 @@ export interface RiskFactorContribution {
   factor: string;
   impactPoints: number;
   detail: string;
-  direction: 'increases_risk' | 'reduces_risk';
+  direction: "increases_risk" | "reduces_risk";
 }
 
 export interface RiskAssessmentResult {
@@ -78,7 +70,7 @@ export interface RiskAssessmentResult {
   materialName: string;
   riskCategory: RiskCategory;
   riskScore: number;
-  baselineMethod: 'Rule-Based + Statistical Anomaly';
+  baselineMethod: "Rule-Based + Statistical Anomaly";
   daysSinceLastMovement: number;
   avgMonthlyDemand: number;
   turnoverRatio: number;
@@ -101,6 +93,8 @@ export interface RiskAssessmentResult {
   mlDeadStockProb90d?: number | null;
   mlForecastNextMonthQty?: number | null;
   mlModelVersion?: string | null;
+  /** Where the ML numbers came from: live ML service call or precomputed fallback. */
+  mlPredictionSource?: "live" | "precomputed" | null;
 }
 
 export interface MonthlyDemandPoint {
@@ -116,7 +110,7 @@ export interface MonthlyDemandPoint {
   statisticalQty?: number;
 }
 
-export type ForecastModelName = 'Moving Average' | 'Holt Exponential Smoothing' | 'Seasonal Naive';
+export type ForecastModelName = "Moving Average" | "Holt Exponential Smoothing" | "Seasonal Naive";
 
 export interface ModelEvaluationMetrics {
   modelName: ForecastModelName;
@@ -140,9 +134,9 @@ export interface ForecastOutput {
   modelVersion: string;
   engineName: string;
   horizonMonths: number;
-  modelChosenBy: 'Lowest WAPE' | 'User selection';
+  modelChosenBy: "Lowest WAPE" | "User selection";
   validation: {
-    method: 'Walk-forward (expanding window, one month ahead)';
+    method: "Walk-forward (expanding window, one month ahead)";
     folds: number;
     minTrainMonths: number;
     firstPeriod: string | null;
@@ -173,7 +167,7 @@ export interface ReorderRecommendationResult {
   reorderPoint: number;
   coverageDays: number;
   estimatedStockoutDate: string | null;
-  stockoutRiskLevel: 'Critical' | 'High' | 'Moderate' | 'Low';
+  stockoutRiskLevel: "Critical" | "High" | "Moderate" | "Low";
   recommendedReorderQty: number;
   suggestedReorderDate: string;
   supplierRiskNote: string;
@@ -189,7 +183,7 @@ export interface MaterialSpecQuery {
   gsm: number;
   widthInches: number;
   construction: string;
-  minQualityGrade?: 'A' | 'B' | 'C';
+  minQualityGrade?: "A" | "B" | "C";
   strictComposition?: boolean;
   requiredQty?: number;
   gsmTolerancePct?: number;
@@ -202,13 +196,13 @@ export interface MaterialSpecQuery {
 export interface BuyerRestriction {
   buyerName: string;
   ruleType:
-    | 'min_quality_grade'
-    | 'max_gsm_tolerance_pct'
-    | 'excluded_fiber'
-    | 'exact_colour_required'
-    | 'excluded_material'
-    | 'approved_buyers_only'
-    | 'shade_approval_required';
+    | "min_quality_grade"
+    | "max_gsm_tolerance_pct"
+    | "excluded_fiber"
+    | "exact_colour_required"
+    | "excluded_material"
+    | "approved_buyers_only"
+    | "shade_approval_required";
   /** Set when the rule applies to one material rather than to everything a buyer orders. */
   materialId?: number | null;
   ruleValue: string;
@@ -241,7 +235,7 @@ export interface CompatibilityCandidate {
   constraintsPassed: string[];
   stockRiskCategory?: RiskCategory | null;
   stockRiskNote?: string | null;
-  qcStatus?: 'Approved' | 'Pending QC' | 'Rejected' | null;
+  qcStatus?: "Approved" | "Pending QC" | "Rejected" | null;
 }
 
 export interface RecoveryOptionEvaluation {
@@ -252,7 +246,7 @@ export interface RecoveryOptionEvaluation {
   grossEstimatedValue: number;
   estimatedCosts: number;
   netRecoveryValue: number;
-  valueType: 'Avoided Procurement Cost' | 'Recovery Revenue' | 'None';
+  valueType: "Avoided Procurement Cost" | "Recovery Revenue" | "None";
   assumptions: string[];
   targetReference: string | null;
   costItems: Array<{ label: string; amount: number }>;
