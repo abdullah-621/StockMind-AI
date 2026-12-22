@@ -450,7 +450,7 @@ export function DashboardPage({ onNavigate }: { onNavigate: (s: NavSection) => v
                 <Bar
                   dataKey="value"
                   name="Book Value (USD)"
-                  fill="#0F172A"
+                  fill="#2563EB"
                   radius={[0, 4, 4, 0]}
                   isAnimationActive={false}
                 />
