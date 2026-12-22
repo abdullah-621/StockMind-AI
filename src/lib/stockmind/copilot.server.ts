@@ -98,13 +98,16 @@ async function callGemini(args: {
       {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": args.apiKey },
-        signal: AbortSignal.timeout(45_000),
+        signal: AbortSignal.timeout(60_000),
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYSTEM_INSTRUCTION }] },
           contents: [{ role: "user", parts: [{ text: args.prompt }] }],
           generationConfig: {
             temperature: 0.2,
-            maxOutputTokens: 1400,
+            maxOutputTokens: 1000,
+            // Free-tier Flash is much faster without extended thinking; the
+            // answer is grounded in the supplied records, not reasoning-heavy.
+            thinkingConfig: { thinkingBudget: 0 },
           },
         }),
       },
@@ -420,7 +423,36 @@ export async function runCopilotQuery(db: Db, user: SessionMember, queryText: st
   }
 
   const prompt = `VERIFIED_BUSINESS_DATA_JSON:\n${JSON.stringify(groundedContext)}\n\nUSER_QUESTION:\n${queryText}`;
-  let answerText = await callGemini({ apiKey, model, prompt });
+  const groundedFallback = () =>
+    buildGroundedCopilotFallback({
+      snapshot: portfolioSnapshot,
+      topRiskMaterials,
+      syntheticMaterials,
+      recoveryPipeline: recoveryRows.map((r) => ({
+        sku: String(r["sku"]),
+        name: String(r["name"] ?? ""),
+        strategy: String(r["strategy"] ?? ""),
+        recoverableQty: Number(r["recoverable_qty"]) || 0,
+        netEstimatedValueUsd: canSeeFullFinancials ? Number(r["net_estimated_value"]) || 0 : null,
+        approvalStatus: String(r["approval_status"] ?? ""),
+      })),
+    });
+  let answerText: string;
+  try {
+    answerText = await callGemini({ apiKey, model, prompt });
+  } catch (error) {
+    // Free-tier Gemini times out or rate-limits sometimes. One retry, then a
+    // deterministic answer from the same verified records instead of an error.
+    const status = error instanceof ApiError ? error.status : 0;
+    if (status === 502 && error instanceof Error && /API key/.test(error.message)) throw error;
+    console.warn("[StockMind] Copilot Gemini call failed; retrying once", error);
+    try {
+      answerText = await callGemini({ apiKey, model, prompt });
+    } catch (retryError) {
+      console.warn("[StockMind] Copilot retry failed; using grounded fallback", retryError);
+      answerText = `${groundedFallback()}\n\n_The AI provider did not respond in time, so this answer was generated directly from the verified StockMind records above._`;
+    }
+  }
 
   if (hasFalseZeroPortfolioClaim(answerText, portfolioSnapshot)) {
     console.warn(
